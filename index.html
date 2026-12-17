@@ -3,18 +3,16 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>首爾 7 天 6 夜自由行｜2027/01/22–01/28</title>
+  <title>首爾七天六夜賞雪行</title>
   <style>
     :root {
-      /* 沉穩冬日莫蘭迪藍 × 高對比戶外可讀配色 */
-      --bg-page: #F4F5F7;
+      --bg-page: #F4F6F8;
       --bg-card: #FFFFFF;
       --bg-subtle: #EDF1F5;
       --primary: #2B4C6F;
       --primary-dark: #1E3650;
       --primary-soft: #E8F0F8;
-      --accent: #C85A32;
-      --accent-soft: #FDF0EB;
+      --accent: #B54708;
       --naver: #029E48;
       --naver-hover: #027E39;
       --text-main: #182230;
@@ -22,12 +20,11 @@
       --text-muted: #667085;
       --border: #DCE3EB;
       --shadow-sm: 0 2px 6px rgba(16, 24, 40, 0.05);
-      --shadow-md: 0 6px 18px rgba(16, 24, 40, 0.08);
-      --radius-lg: 16px;
+      --radius-lg: 14px;
       --radius-md: 12px;
       --radius-sm: 8px;
 
-      /* 類別柔和標籤色（高對比） */
+      /* 類別柔和標籤色 */
       --tag-transport-bg: #E6F0FA;
       --tag-transport-fg: #1D4E89;
       --tag-sight-bg: #E8F5E9;
@@ -78,79 +75,24 @@
       color: inherit;
     }
 
-    /* ================= 頂部主視覺 Banner ================= */
+    /* ================= 頂部極簡標題區 ================= */
     .hero {
-      background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 65%, #3E6894 100%);
+      background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 100%);
       color: #FFFFFF;
-      padding: 22px 16px 20px;
+      padding: 24px 16px;
     }
 
     .hero-inner {
       max-width: 1080px;
       margin: 0 auto;
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-    }
-
-    .hero-top {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: flex-start;
-      gap: 12px;
-    }
-
-    .hero-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      background: rgba(255, 255, 255, 0.16);
-      border: 1px solid rgba(255, 255, 255, 0.25);
-      padding: 4px 12px;
-      border-radius: 999px;
-      font-size: 13px;
-      font-weight: 600;
-      letter-spacing: 0.3px;
     }
 
     .hero h1 {
-      margin: 8px 0 4px;
-      font-size: 24px;
-      line-height: 1.3;
-      letter-spacing: -0.3px;
-    }
-
-    .hero-sub {
       margin: 0;
-      font-size: 14px;
-      color: rgba(255, 255, 255, 0.88);
-    }
-
-    .hero-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-
-    .btn-hero {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 6px;
-      min-height: 44px;
-      padding: 0 14px;
-      border-radius: var(--radius-sm);
-      font-size: 14px;
-      font-weight: 600;
-      background: rgba(255, 255, 255, 0.15);
-      color: #FFFFFF;
-      border: 1px solid rgba(255, 255, 255, 0.28);
-      transition: background 0.15s ease;
-    }
-
-    .btn-hero:hover, .btn-hero:active {
-      background: rgba(255, 255, 255, 0.26);
+      font-size: 26px;
+      font-weight: 800;
+      line-height: 1.3;
+      letter-spacing: 0.5px;
     }
 
     /* ================= 手機版吸頂橫向導覽列 (<768px) ================= */
@@ -207,7 +149,6 @@
     .nav-pill.active {
       background: var(--primary);
       color: #FFFFFF;
-      box-shadow: 0 3px 8px rgba(43, 76, 111, 0.28);
     }
 
     .nav-pill.tool-pill {
@@ -217,12 +158,12 @@
     }
 
     .nav-pill.tool-pill.active {
-      background: var(--accent);
-      border-color: var(--accent);
+      background: var(--primary-dark);
+      border-color: var(--primary-dark);
       color: #FFFFFF;
     }
 
-    /* ================= 主體響應式容器 ================= */
+    /* ================= 主體容器 ================= */
     .app-shell {
       max-width: 1080px;
       margin: 0 auto;
@@ -240,7 +181,7 @@
       gap: 18px;
     }
 
-    /* ================= 卡片共用樣式 ================= */
+    /* ================= 卡片與行前總覽區 ================= */
     .card {
       background: var(--bg-card);
       border: 1px solid var(--border);
@@ -249,15 +190,14 @@
       overflow: hidden;
     }
 
-    /* ================= 行前總覽區（可收合） ================= */
     .overview-header {
       width: 100%;
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 12px;
-      padding: 16px 18px;
-      min-height: 56px;
+      padding: 15px 18px;
+      min-height: 54px;
       background: #FFFFFF;
       text-align: left;
       border-bottom: 1px solid transparent;
@@ -272,13 +212,7 @@
       border-bottom-color: var(--border);
     }
 
-    .overview-title-wrap {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .overview-title-wrap h2 {
+    .overview-header h2 {
       margin: 0;
       font-size: 17px;
       font-weight: 800;
@@ -289,14 +223,19 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      width: 32px;
-      height: 32px;
+      width: 30px;
+      height: 30px;
       border-radius: 50%;
       background: var(--bg-subtle);
       color: var(--primary);
-      font-size: 14px;
       transition: transform 0.2s ease;
       flex-shrink: 0;
+    }
+
+    .chevron svg {
+      width: 16px;
+      height: 16px;
+      display: block;
     }
 
     [aria-expanded="true"] .chevron {
@@ -304,7 +243,7 @@
     }
 
     .overview-body {
-      padding: 16px 18px 20px;
+      padding: 16px 18px 18px;
       display: grid;
       grid-template-columns: 1fr;
       gap: 14px;
@@ -326,9 +265,8 @@
       font-size: 15px;
       font-weight: 800;
       color: var(--primary);
-      display: flex;
-      align-items: center;
-      gap: 6px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--border);
     }
 
     .flight-row {
@@ -388,7 +326,6 @@
       font-size: 12px;
       font-weight: 700;
       color: var(--text-muted);
-      text-transform: uppercase;
     }
 
     .kv-value {
@@ -411,37 +348,28 @@
 
     .emergency-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
       gap: 8px;
-      margin-top: 6px;
     }
 
     .emergency-item {
       background: #FFFFFF;
       border: 1px solid var(--border);
       border-radius: var(--radius-sm);
-      padding: 8px 10px;
+      padding: 10px 12px;
       font-size: 13px;
+      color: var(--text-secondary);
     }
 
     .emergency-item strong {
       display: block;
-      font-size: 15px;
+      margin-top: 2px;
+      font-size: 16px;
       color: var(--accent);
+      font-variant-numeric: tabular-nums;
     }
 
-    .tips-list {
-      margin: 8px 0 0;
-      padding-left: 18px;
-      font-size: 14px;
-      color: var(--text-secondary);
-    }
-
-    .tips-list li {
-      margin-bottom: 6px;
-    }
-
-    /* ================= 動作按鈕列（確保 >= 44px） ================= */
+    /* ================= 共用按鈕（確保高度 >= 44px） ================= */
     .btn-row {
       display: flex;
       flex-wrap: wrap;
@@ -453,7 +381,6 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 6px;
       min-height: 44px;
       padding: 0 14px;
       border-radius: var(--radius-sm);
@@ -505,7 +432,16 @@
       color: var(--text-main);
     }
 
-    /* ================= 每日行程區塊與時間軸 ================= */
+    .btn-primary {
+      background: var(--primary);
+      color: #FFFFFF;
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-dark);
+    }
+
+    /* ================= 工具列與視圖切換 ================= */
     .view-panel {
       display: none;
     }
@@ -522,6 +458,29 @@
       display: block;
     }
 
+    .itinerary-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .btn-tool {
+      min-height: 40px;
+      padding: 0 14px;
+      border-radius: var(--radius-sm);
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--primary-dark);
+    }
+
+    .btn-tool:hover {
+      background: var(--bg-subtle);
+    }
+
     .day-banner {
       background: #FFFFFF;
       border: 1px solid var(--border);
@@ -530,24 +489,15 @@
       padding: 16px 18px;
       margin-bottom: 16px;
       box-shadow: var(--shadow-sm);
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .day-banner-left {
-      display: flex;
-      flex-direction: column;
-      gap: 4px;
     }
 
     .day-kicker {
+      display: block;
       font-size: 13px;
       font-weight: 800;
       color: var(--primary);
       letter-spacing: 0.4px;
+      margin-bottom: 4px;
     }
 
     .day-banner h2 {
@@ -557,90 +507,86 @@
       color: var(--text-main);
     }
 
-    .day-cost-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 6px 12px;
-      border-radius: 999px;
-      background: var(--accent-soft);
-      color: var(--accent);
-      font-size: 13px;
-      font-weight: 700;
-      white-space: nowrap;
-    }
-
+    /* ================= 獨立時間式視覺時間軸 ================= */
     .timeline {
-      position: relative;
-      padding-left: 20px;
       display: flex;
       flex-direction: column;
       gap: 14px;
     }
 
-    .timeline::before {
-      content: "";
-      position: absolute;
-      left: 6px;
-      top: 14px;
-      bottom: 14px;
-      width: 3px;
-      background: #D0DBE6;
-      border-radius: 2px;
-    }
-
-    .timeline-card {
-      position: relative;
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-md);
-      padding: 16px;
-      box-shadow: var(--shadow-sm);
+    .timeline-row {
+      display: flex;
+      flex-direction: column;
       break-inside: avoid;
     }
 
-    .timeline-dot {
-      position: absolute;
-      left: -21px;
-      top: 20px;
-      width: 15px;
-      height: 15px;
-      border-radius: 50%;
+    /* 手機版：獨立時間標題條位於卡片最上方，直接醒目 */
+    .time-col {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
       background: var(--primary);
-      border: 3px solid var(--bg-page);
-      box-shadow: 0 0 0 2px var(--primary);
+      color: #FFFFFF;
+      padding: 9px 16px;
+      border-radius: var(--radius-md) var(--radius-md) 0 0;
     }
 
-    .timeline-dot.cat-food { background: #D97706; box-shadow: 0 0 0 2px #D97706; }
-    .timeline-dot.cat-sight { background: #16A34A; box-shadow: 0 0 0 2px #16A34A; }
-    .timeline-dot.cat-shop { background: #9333EA; box-shadow: 0 0 0 2px #9333EA; }
-    .timeline-dot.cat-exp { background: #DB2777; box-shadow: 0 0 0 2px #DB2777; }
-    .timeline-dot.cat-stay { background: #0284C7; box-shadow: 0 0 0 2px #0284C7; }
-    .timeline-dot.cat-opt { background: #64748B; box-shadow: 0 0 0 2px #64748B; }
+    .time-label {
+      font-size: 16px;
+      font-weight: 800;
+      letter-spacing: 0.4px;
+      font-variant-numeric: tabular-nums;
+      line-height: 1.25;
+    }
 
-    .card-meta-top {
+    .time-col .mobile-cat {
+      font-size: 12px;
+      font-weight: 700;
+      padding: 2px 10px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.2);
+      color: #FFFFFF;
+    }
+
+    .timeline-axis {
+      display: none;
+    }
+
+    .timeline-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-top: none;
+      border-radius: 0 0 var(--radius-md) var(--radius-md);
+      padding: 15px 16px 16px;
+      box-shadow: var(--shadow-sm);
+      flex: 1;
+      min-width: 0;
+    }
+
+    .card-head {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
+      justify-content: space-between;
       gap: 8px;
       margin-bottom: 8px;
     }
 
-    .time-badge {
-      font-size: 14px;
+    .card-title {
+      margin: 0;
+      font-size: 18px;
       font-weight: 800;
-      color: var(--primary-dark);
-      background: var(--bg-subtle);
-      padding: 3px 10px;
-      border-radius: 6px;
-      font-variant-numeric: tabular-nums;
+      color: var(--text-main);
+      line-height: 1.3;
     }
 
-    .cat-badge {
+    .desktop-cat {
+      display: none;
       font-size: 12px;
       font-weight: 700;
       padding: 3px 10px;
       border-radius: 999px;
+      flex-shrink: 0;
     }
 
     .cat-transport { background: var(--tag-transport-bg); color: var(--tag-transport-fg); }
@@ -651,21 +597,11 @@
     .cat-exp { background: var(--tag-exp-bg); color: var(--tag-exp-fg); }
     .cat-opt { background: var(--tag-opt-bg); color: var(--tag-opt-fg); }
 
-    .duration-pill {
+    .card-meta-sub {
       font-size: 13px;
       font-weight: 600;
       color: var(--text-muted);
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
-    }
-
-    .card-title {
-      margin: 0 0 6px;
-      font-size: 18px;
-      font-weight: 800;
-      color: var(--text-main);
-      line-height: 1.35;
+      margin-bottom: 6px;
     }
 
     .card-desc {
@@ -673,19 +609,6 @@
       font-size: 15px;
       color: var(--text-secondary);
       line-height: 1.65;
-    }
-
-    .card-cost-inline {
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      margin-top: 8px;
-      font-size: 13px;
-      font-weight: 700;
-      color: var(--accent);
-      background: var(--accent-soft);
-      padding: 3px 10px;
-      border-radius: 6px;
     }
 
     /* ================= 細節折疊區塊 ================= */
@@ -719,302 +642,176 @@
       margin-bottom: 0;
     }
 
-    /* ================= 待辦清單面板 ================= */
+    /* ================= 提醒事項面板（條列式） ================= */
     .panel-card {
       background: #FFFFFF;
       border: 1px solid var(--border);
       border-radius: var(--radius-lg);
-      padding: 18px;
+      padding: 20px 18px;
       box-shadow: var(--shadow-sm);
     }
 
-    .panel-header {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 10px;
-      margin-bottom: 14px;
-    }
-
-    .panel-header h2 {
-      margin: 0;
+    .panel-card h2 {
+      margin: 0 0 16px;
       font-size: 20px;
+      font-weight: 800;
       color: var(--primary-dark);
+      padding-bottom: 10px;
+      border-bottom: 2px solid var(--primary-soft);
     }
 
-    .progress-wrap {
-      margin-bottom: 18px;
+    .reminder-group {
+      margin-bottom: 20px;
     }
 
-    .progress-meta {
-      display: flex;
-      justify-content: space-between;
-      font-size: 14px;
-      font-weight: 700;
-      color: var(--primary-dark);
-      margin-bottom: 6px;
+    .reminder-group:last-child {
+      margin-bottom: 0;
     }
 
-    .progress-bar {
-      width: 100%;
-      height: 10px;
-      background: var(--bg-subtle);
-      border-radius: 999px;
-      overflow: hidden;
-    }
-
-    .progress-fill {
-      height: 100%;
-      background: linear-gradient(90deg, var(--primary), var(--naver));
-      width: 0%;
-      transition: width 0.25s ease;
-    }
-
-    .checklist-add-form {
-      display: flex;
-      gap: 8px;
-      margin-bottom: 18px;
-    }
-
-    .checklist-input {
-      flex: 1;
-      min-width: 0;
-      min-height: 44px;
-      padding: 0 14px;
-      border: 1px solid var(--border);
-      border-radius: var(--radius-sm);
-      font-size: 15px;
-      font-family: inherit;
-    }
-
-    .checklist-input:focus {
-      outline: 2px solid var(--primary);
-      border-color: var(--primary);
-    }
-
-    .btn-primary {
-      background: var(--primary);
-      color: #FFFFFF;
-    }
-
-    .btn-primary:hover {
-      background: var(--primary-dark);
-    }
-
-    .check-group-title {
+    .reminder-group h3 {
+      margin: 0 0 10px;
       font-size: 15px;
       font-weight: 800;
       color: var(--primary);
-      margin: 18px 0 8px;
-      padding-bottom: 6px;
-      border-bottom: 1px solid var(--border);
+      background: var(--bg-subtle);
+      padding: 6px 12px;
+      border-radius: var(--radius-sm);
     }
 
-    .check-list {
-      list-style: none;
+    .reminder-list {
       margin: 0;
-      padding: 0;
+      padding-left: 22px;
       display: flex;
       flex-direction: column;
       gap: 8px;
-    }
-
-    .check-item {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      min-height: 46px;
-      padding: 8px 12px;
-      border: 1px solid var(--border);
-      border-radius: var(--radius-sm);
-      background: #FFFFFF;
-      transition: background 0.15s;
-    }
-
-    .check-item.done {
-      background: #F8FAFC;
-      border-color: #E2E8F0;
-    }
-
-    .check-label {
-      flex: 1;
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      cursor: pointer;
       font-size: 15px;
-      line-height: 1.45;
-      min-height: 30px;
+      color: var(--text-main);
+      line-height: 1.6;
     }
 
-    .check-label input[type="checkbox"] {
-      width: 22px;
-      height: 22px;
-      accent-color: var(--primary);
-      flex-shrink: 0;
-      cursor: pointer;
+    .reminder-list li::marker {
+      color: var(--primary);
+      font-weight: 700;
     }
 
-    .check-item.done .check-text {
-      text-decoration: line-through;
-      color: var(--text-muted);
-    }
-
-    .btn-del-item {
-      min-width: 36px;
-      min-height: 36px;
-      border-radius: 6px;
-      color: var(--text-muted);
-      font-size: 16px;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-    }
-
-    .btn-del-item:hover {
-      background: #FEE2E2;
-      color: #B91C1C;
-    }
-
-    /* ================= 預估花費與匯率面板 ================= */
-    .budget-controls {
+    /* ================= 匯率試算面板 ================= */
+    .rate-setting-bar {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
+      justify-content: space-between;
       gap: 12px;
-      padding: 14px;
+      padding: 14px 16px;
       background: var(--bg-subtle);
       border-radius: var(--radius-md);
-      margin-bottom: 16px;
+      margin-bottom: 18px;
     }
 
     .rate-box {
       display: flex;
       align-items: center;
       gap: 8px;
-      font-size: 14px;
+      font-size: 15px;
       font-weight: 700;
+      color: var(--primary-dark);
     }
 
     .rate-input {
-      width: 72px;
-      min-height: 40px;
+      width: 82px;
+      min-height: 44px;
       padding: 0 10px;
-      border: 1px solid var(--border);
-      border-radius: 6px;
-      font-size: 15px;
-      font-weight: 700;
+      border: 1px solid #C2CFDC;
+      border-radius: var(--radius-sm);
+      font-size: 16px;
+      font-weight: 800;
       text-align: center;
       background: #FFFFFF;
+      color: var(--primary-dark);
     }
 
-    .mode-switch {
-      display: inline-flex;
+    .converter-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+      margin-bottom: 20px;
+    }
+
+    .converter-box {
+      background: #F9FAFB;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 16px;
+    }
+
+    .converter-box label {
+      display: block;
+      font-size: 13px;
+      font-weight: 800;
+      color: var(--primary);
+      margin-bottom: 8px;
+    }
+
+    .currency-input {
+      width: 100%;
+      min-height: 48px;
+      padding: 0 14px;
+      border: 1px solid #C2CFDC;
+      border-radius: var(--radius-sm);
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--text-main);
+      background: #FFFFFF;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .currency-input:focus, .rate-input:focus {
+      outline: 2px solid var(--primary);
+      border-color: var(--primary);
+    }
+
+    .quick-table-title {
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--primary-dark);
+      margin: 0 0 10px;
+    }
+
+    .quick-rate-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+    }
+
+    .quick-rate-btn {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      padding: 12px 14px;
+      min-height: 44px;
+      border-radius: var(--radius-sm);
       background: #FFFFFF;
       border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 3px;
-      margin-left: auto;
+      text-align: left;
+      transition: all 0.15s ease;
     }
 
-    .mode-btn {
-      min-height: 38px;
-      padding: 0 14px;
-      border-radius: 6px;
+    .quick-rate-btn:hover, .quick-rate-btn:active {
+      background: var(--primary-soft);
+      border-color: var(--primary);
+    }
+
+    .qr-krw {
       font-size: 14px;
       font-weight: 700;
       color: var(--text-secondary);
+      font-variant-numeric: tabular-nums;
     }
 
-    .mode-btn.active {
-      background: var(--primary);
-      color: #FFFFFF;
-    }
-
-    .budget-summary-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-      gap: 12px;
-      margin-bottom: 18px;
-    }
-
-    .summary-tile {
-      background: linear-gradient(135deg, #F8FAFC, #EDF2F7);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-md);
-      padding: 14px 16px;
-    }
-
-    .summary-tile.highlight {
-      background: linear-gradient(135deg, var(--primary-dark), var(--primary));
-      color: #FFFFFF;
-      border-color: var(--primary-dark);
-    }
-
-    .summary-label {
-      font-size: 13px;
-      font-weight: 700;
-      opacity: 0.85;
-    }
-
-    .summary-amount {
-      font-size: 22px;
+    .qr-twd {
+      font-size: 17px;
       font-weight: 800;
-      margin-top: 4px;
+      color: var(--primary-dark);
       font-variant-numeric: tabular-nums;
-    }
-
-    .summary-sub {
-      font-size: 13px;
-      opacity: 0.85;
-      margin-top: 2px;
-    }
-
-    .budget-table-wrap {
-      overflow-x: auto;
-    }
-
-    .budget-table {
-      width: 100%;
-      border-collapse: collapse;
-      font-size: 15px;
-    }
-
-    .budget-table th, .budget-table td {
-      padding: 12px 10px;
-      border-bottom: 1px solid var(--border);
-      text-align: left;
-      vertical-align: middle;
-    }
-
-    .budget-table th {
-      font-size: 13px;
-      color: var(--text-muted);
-      background: #F8FAFC;
-      font-weight: 700;
-    }
-
-    .budget-num-input {
-      width: 108px;
-      min-height: 38px;
-      padding: 4px 8px;
-      border: 1px solid var(--border);
-      border-radius: 6px;
-      font-size: 15px;
-      font-weight: 700;
-      text-align: right;
-      font-variant-numeric: tabular-nums;
-    }
-
-    .budget-num-input:focus {
-      outline: 2px solid var(--primary);
-    }
-
-    .budget-note {
-      font-size: 12px;
-      color: var(--text-muted);
-      display: block;
       margin-top: 2px;
     }
 
@@ -1044,6 +841,105 @@
       transform: translateX(-50%) translateY(0);
     }
 
+    /* ================= 中大螢幕：獨立左側時間欄 (>=640px) ================= */
+    @media (min-width: 640px) {
+      .timeline {
+        gap: 0;
+      }
+
+      .timeline-row {
+        display: grid;
+        grid-template-columns: 124px 28px 1fr;
+        align-items: stretch;
+      }
+
+      .time-col {
+        background: transparent;
+        color: var(--primary-dark);
+        padding: 18px 8px 18px 0;
+        border-radius: 0;
+        flex-direction: column;
+        align-items: flex-end;
+        justify-content: flex-start;
+        text-align: right;
+      }
+
+      .time-label {
+        display: inline-block;
+        background: var(--primary-soft);
+        color: var(--primary-dark);
+        border: 1px solid #C9D9E8;
+        padding: 6px 10px;
+        border-radius: var(--radius-sm);
+        font-size: 15px;
+        font-weight: 800;
+        width: 100%;
+        text-align: center;
+      }
+
+      .time-col .mobile-cat {
+        display: none;
+      }
+
+      .timeline-axis {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        position: relative;
+      }
+
+      .timeline-axis::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        width: 2px;
+        background: #CBD5E1;
+      }
+
+      .timeline-row:first-child .timeline-axis::before {
+        top: 26px;
+      }
+
+      .timeline-row:last-child .timeline-axis::before {
+        bottom: calc(100% - 26px);
+      }
+
+      .axis-dot {
+        position: relative;
+        z-index: 1;
+        margin-top: 22px;
+        width: 12px;
+        height: 12px;
+        border-radius: 50%;
+        background: var(--primary);
+        border: 3px solid var(--bg-page);
+        box-shadow: 0 0 0 2px var(--primary);
+      }
+
+      .timeline-card {
+        border-top: 1px solid var(--border);
+        border-radius: var(--radius-md);
+        margin-bottom: 14px;
+      }
+
+      .timeline-row:last-child .timeline-card {
+        margin-bottom: 0;
+      }
+
+      .desktop-cat {
+        display: inline-block;
+      }
+
+      .converter-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .quick-rate-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
     /* ================= 電腦版雙欄排版 (>=768px) ================= */
     @media (min-width: 768px) {
       .hero {
@@ -1061,7 +957,7 @@
       .app-shell {
         padding: 24px 20px 64px;
         display: grid;
-        grid-template-columns: 270px 1fr;
+        grid-template-columns: 256px 1fr;
         gap: 24px;
         align-items: start;
       }
@@ -1129,21 +1025,6 @@
         display: block;
       }
 
-      .side-badge {
-        font-size: 12px;
-        font-weight: 700;
-        padding: 2px 8px;
-        border-radius: 999px;
-        background: var(--bg-subtle);
-        color: var(--primary);
-        flex-shrink: 0;
-      }
-
-      .side-btn.active .side-badge {
-        background: rgba(255, 255, 255, 0.22);
-        color: #FFFFFF;
-      }
-
       .overview-body {
         grid-template-columns: repeat(2, 1fr);
       }
@@ -1162,19 +1043,16 @@
       body {
         background: #FFFFFF !important;
         color: #000000 !important;
-        font-size: 12pt;
+        font-size: 11.5pt;
       }
 
       .mobile-nav,
       .sidebar,
-      .hero-actions,
+      .itinerary-toolbar,
       .btn-row,
       .btn-detail,
       .chevron,
-      .toast,
-      .checklist-add-form,
-      .btn-del-item,
-      .budget-controls {
+      .toast {
         display: none !important;
       }
 
@@ -1182,12 +1060,7 @@
         background: #FFFFFF !important;
         color: #000000 !important;
         border-bottom: 2px solid #2B4C6F;
-        padding: 0 0 12px 0 !important;
-      }
-
-      .hero-badge, .hero-sub {
-        color: #333333 !important;
-        border-color: #999999 !important;
+        padding: 0 0 10px 0 !important;
       }
 
       .app-shell {
@@ -1202,15 +1075,18 @@
         grid-template-columns: 1fr 1fr !important;
       }
 
-      /* 列印時強制展開所有天數與所有細節 */
-      #panel-itinerary {
+      #panel-itinerary,
+      #panel-reminders {
         display: block !important;
+      }
+
+      #panel-reminders {
+        page-break-before: always;
       }
 
       .day-section {
         display: block !important;
-        margin-bottom: 20px;
-        page-break-inside: auto;
+        margin-bottom: 18px;
       }
 
       .detail-box {
@@ -1218,17 +1094,17 @@
         background: #F9FAFB !important;
       }
 
-      #panel-budget {
-        display: block !important;
-        page-break-before: always;
-      }
-
       .card, .timeline-card, .panel-card, .day-banner {
         box-shadow: none !important;
         border-color: #CCCCCC !important;
       }
 
-      .timeline-card {
+      .time-col {
+        background: #EDF1F5 !important;
+        color: #000000 !important;
+      }
+
+      .timeline-row {
         break-inside: avoid;
       }
     }
@@ -1236,60 +1112,48 @@
 </head>
 <body>
 
-  <!-- 頂部 Banner -->
+  <!-- 最上方區塊：僅保留標題 -->
   <header class="hero">
     <div class="hero-inner">
-      <div class="hero-top">
-        <div>
-          <span class="hero-badge">🇰🇷 2027/01/22 (五) – 01/28 (四)｜5人同行</span>
-          <h1>首爾七天六夜冬日自由行</h1>
-          <p class="hero-sub">台中 ✈️ 仁川 T2｜龍山區解放村包棟民宿｜滑雪・冰釣・汗蒸幕・逛街美食全攻略</p>
-        </div>
-        <div class="hero-actions">
-          <button type="button" class="btn-hero" id="btnToggleAllDetails">📂 展開全部細節</button>
-          <button type="button" class="btn-hero" onclick="window.print()">🖨️ 列印 / 存 PDF</button>
-        </div>
-      </div>
+      <h1>首爾七天六夜賞雪行</h1>
     </div>
   </header>
 
-  <!-- 手機版吸頂導覽列 -->
+  <!-- 手機版吸頂橫向導覽列 -->
   <nav class="mobile-nav" aria-label="行程天數導覽">
     <div class="mobile-nav-scroll" id="mobileNavContainer"></div>
   </nav>
 
-  <!-- 主體架構 -->
+  <!-- 主體雙欄架構 -->
   <div class="app-shell">
-    <!-- 電腦版左側固定目錄欄 -->
+    <!-- 電腦版左側固定目錄 -->
     <aside class="sidebar" aria-label="側邊目錄">
       <div class="sidebar-card">
-        <div class="sidebar-section-title">行程天數切換</div>
+        <div class="sidebar-section-title">行程天數</div>
         <div class="side-nav-list" id="desktopDayNav"></div>
       </div>
 
       <div class="sidebar-card">
-        <div class="sidebar-section-title">實用工具箱</div>
+        <div class="sidebar-section-title">工具與提醒</div>
         <div class="side-nav-list">
-          <button type="button" class="side-btn" data-nav="checklist">
-            <span>✅ 待辦清單</span>
-            <span class="side-badge" id="sideCheckProgress">0/0</span>
+          <button type="button" class="side-btn" data-nav="reminders">
+            <span>提醒事項</span>
           </button>
-          <button type="button" class="side-btn" data-nav="budget">
-            <span>💰 預估花費</span>
-            <span class="side-badge" id="sideBudgetBadge">試算</span>
+          <button type="button" class="side-btn" data-nav="exchange">
+            <span>匯率試算</span>
           </button>
         </div>
       </div>
 
       <div class="sidebar-card">
         <div class="sidebar-section-title">住宿地址快取</div>
-        <div style="font-size:13px; color:var(--text-secondary); margin-bottom:8px;">
+        <div style="font-size:13px; color:var(--text-secondary); margin-bottom:10px;">
           龍山區解放村一帶（房東 Crystal）<br />
           <strong style="color:var(--primary-dark);">서울 용산구 신흥로14길 6-4</strong>
         </div>
         <div style="display:flex; flex-direction:column; gap:6px;">
-          <button type="button" class="btn btn-copy" style="width:100%;" onclick="copyText('서울특별시 용산구 신흥로14길 6-4 (Seoul Yongsan-gu Sinheung-ro 14-gil 6-4)', '已複製民宿韓英地址！')">📋 複製民宿地址</button>
-          <a class="btn btn-naver" style="width:100%;" target="_blank" rel="noopener noreferrer" href="https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%20%EC%9A%A9%EC%82%B0%EA%B5%AC%20%EC%8B%A0%ED%9D%A5%EB%A1%9C14%EA%B8%B8%206-4">🗺️ Naver Map 導航</a>
+          <button type="button" class="btn btn-copy" style="width:100%;" onclick="copyText('서울특별시 용산구 신흥로14길 6-4 (Seoul Yongsan-gu Sinheung-ro 14-gil 6-4)', '已複製民宿韓英地址')">複製民宿地址</button>
+          <a class="btn btn-naver" style="width:100%;" target="_blank" rel="noopener noreferrer" href="https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%20%EC%9A%A9%EC%82%B0%EA%B5%AC%20%EC%8B%A0%ED%9D%A5%EB%A1%9C14%EA%B8%B8%206-4">Naver Map 導航</a>
         </div>
       </div>
     </aside>
@@ -1300,40 +1164,41 @@
       <!-- 1. 行前總覽區（可收合） -->
       <section class="card" aria-label="行前總覽資訊">
         <button type="button" class="overview-header" id="overviewToggle" aria-expanded="true" aria-controls="overviewBody">
-          <div class="overview-title-wrap">
-            <span style="font-size:20px;">📋</span>
-            <h2>行前總覽｜航班・住宿・緊急聯絡</h2>
-          </div>
-          <span class="chevron" aria-hidden="true">▾</span>
+          <h2>行前總覽｜航班・住宿・緊急聯絡</h2>
+          <span class="chevron" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </span>
         </button>
 
         <div class="overview-body" id="overviewBody">
           <!-- 航班資訊 -->
           <div class="info-box">
-            <h3>✈️ 航班資訊（大韓航空）</h3>
+            <h3>航班資訊（大韓航空）</h3>
             <div class="flight-row">
               <span class="flight-tag">去程｜2027/01/22（五）KE2032</span>
               <div class="flight-route">17:50 臺中國際機場 T2 → 21:30 仁川國際機場 T2</div>
-              <div class="flight-meta">建議 15:20–15:50 抵達報到｜託運行李 23kg／件</div>
+              <div class="flight-meta">15:20–15:50 報到託運｜託運行李額度 23 公斤／人</div>
             </div>
             <div class="flight-row">
               <span class="flight-tag">回程｜2027/01/28（四）KE2031</span>
               <div class="flight-route">14:15 仁川國際機場 T2 → 16:25 臺中國際機場 T2</div>
-              <div class="flight-meta">10:00 準時包車出發｜T2 自助退稅 Kiosk</div>
+              <div class="flight-meta">10:00 準時包車出發｜T2 辦理自助退稅</div>
             </div>
           </div>
 
           <!-- 住宿資訊 -->
           <div class="info-box">
-            <h3>🏠 住宿資訊（6 晚・5 位）</h3>
+            <h3>住宿資訊（6 晚・5 位）</h3>
             <ul class="kv-list">
               <li>
-                <span class="kv-label">日期與房東</span>
-                <span class="kv-value">01/22（五）入住 ～ 01/28（四）退房｜房東：<strong>Crystal</strong></span>
+                <span class="kv-label">入退房日期與房東</span>
+                <span class="kv-value">2027/01/22（五）入住 ～ 01/28（四）退房｜房東：<strong>Crystal</strong></span>
               </li>
               <li>
-                <span class="kv-label">入退房時間</span>
-                <span class="kv-value">預計 01/22 23:45 晚間入住（已報備）／規定 11:00 退房（建議 <strong>10:00</strong> 上車）</span>
+                <span class="kv-label">約定入退房時間</span>
+                <span class="kv-value">預計 01/22 23:45 左右入住（已報備）／規定 11:00 退房（建議 <strong>10:00</strong> 提早退房上車）</span>
               </li>
               <li>
                 <span class="kv-label">民宿地址（龍山區解放村一帶）</span>
@@ -1342,15 +1207,15 @@
               </li>
             </ul>
             <div class="btn-row">
-              <a class="btn btn-naver" target="_blank" rel="noopener noreferrer" href="https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%20%EC%9A%A9%EC%82%B0%EA%B5%AC%20%EC%8B%A0%ED%9D%A5%EB%A1%9C14%EA%B8%B8%206-4">🗺️ Naver Map</a>
+              <a class="btn btn-naver" target="_blank" rel="noopener noreferrer" href="https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%20%EC%9A%A9%EC%82%B0%EA%B5%AC%20%EC%8B%A0%ED%9D%A5%EB%A1%9C14%EA%B8%B8%206-4">Naver Map</a>
               <a class="btn btn-google" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&query=Seoul+Yongsan-gu+Sinheung-ro+14-gil+6-4">Google Maps</a>
-              <button type="button" class="btn btn-copy" onclick="copyText('서울특별시 용산구 신흥로14길 6-4', '已複製韓文民宿地址！')">📋 複製韓文地址</button>
+              <button type="button" class="btn btn-copy" onclick="copyText('서울특별시 용산구 신흥로14길 6-4', '已複製韓文民宿地址')">複製韓文地址</button>
             </div>
           </div>
 
-          <!-- 緊急聯絡與冬日提醒 -->
+          <!-- 緊急聯絡（僅保留緊急聯絡電話，提醒文字已移至提醒事項） -->
           <div class="info-box span-2">
-            <h3>🆘 緊急聯絡與重點提醒</h3>
+            <h3>緊急聯絡</h3>
             <div class="emergency-grid">
               <div class="emergency-item">
                 <span>韓國報警</span>
@@ -1369,107 +1234,96 @@
                 <strong>+82-10-9080-2761</strong>
               </div>
             </div>
-            <ul class="tips-list">
-              <li><strong>冬季極寒防備：</strong>1 月底首爾常跌破 0°C，Day 6 華川山鱒魚冰釣體感極冷，務必準備<strong>足底暖暖包、防水手套、毛帽與發熱衣</strong>。</li>
-              <li><strong>5 人移動策略：</strong>一般計程車最多載 4 人，5 人同行叫車請選 <strong>Kakao T 大型車（Venti）</strong> 或拆成 2 台車；往返機場已安排 9 人座以上包車。</li>
-              <li><strong>退稅與行李：</strong>隨身攜帶護照以利樂天超市與免稅店現場退稅；大韓航空託運行李 <strong>23kg／人</strong>，廣藏市場棉被請現場真空壓縮。</li>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. 每日行程面板 -->
+      <div id="panel-itinerary" class="view-panel active">
+        <div class="itinerary-toolbar">
+          <button type="button" class="btn-tool" id="btnToggleAllDetails">展開全部細節</button>
+          <button type="button" class="btn-tool" onclick="window.print()">列印 / 存成 PDF</button>
+        </div>
+        <div id="daysContainer"></div>
+      </div>
+
+      <!-- 3. 提醒事項面板（條列式） -->
+      <section id="panel-reminders" class="view-panel" aria-label="提醒事項">
+        <div class="panel-card">
+          <h2>提醒事項</h2>
+
+          <div class="reminder-group">
+            <h3>行前與現地重點提醒</h3>
+            <ul class="reminder-list">
+              <li><strong>冬季極寒防備：</strong>1 月底首爾氣溫常跌破零度，Day 6 華川山鱒魚冰釣體感極冷，務必準備足底暖暖包、貼式暖暖包、防水手套、毛帽、防風長羽絨衣與發熱衣褲。</li>
+              <li><strong>5 人移動策略：</strong>一般計程車最多搭乘 4 人，5 人同行叫車請選 Kakao T 大型車（Venti）或拆成 2 台車；往返機場已安排 9 人座以上包車。</li>
+              <li><strong>退稅與行李額度：</strong>隨身攜帶護照正本以利樂天超市與免稅店辦理現場即時退稅；大韓航空託運行李為 23 公斤／人，廣藏市場購買棉被請現場真空壓縮。</li>
+            </ul>
+          </div>
+
+          <div class="reminder-group">
+            <h3>證件、航班與預訂確認</h3>
+            <ul class="reminder-list">
+              <li>確認 5 位同行者護照效期皆超過 6 個月。</li>
+              <li>核對大韓航空 KE2032（去程）與 KE2031（回程）電子機票與航廈資訊（皆為第二航廈 T2）。</li>
+              <li>行前一天再次確認來回機場 9 人座以上包車預約（01/22 接機與 01/28 10:00 送機）。</li>
+              <li>提前向房東 Crystal 取得龍山民宿自助入住密碼並截圖離線保存。</li>
+              <li>與阿母確認 Day 4 滑雪一日團的確切雪場名稱與上下車集合時間。</li>
+              <li>事先下載 Day 6 KKday 華川山鱒魚慶典（套餐 A）電子憑證。</li>
+              <li>提前準備韓國 eSIM 或實體網卡，並於手機安裝 Naver Map、Kakao T 與 Papago 翻譯。</li>
+            </ul>
+          </div>
+
+          <div class="reminder-group">
+            <h3>裝備與隨身物品</h3>
+            <ul class="reminder-list">
+              <li>滑雪與溜冰必備：防水手套（溜冰場規定須配戴）、厚長襪（過小腿避免雪靴磨腳）、防風脖圍與防滑靴。</li>
+              <li>保濕與電子設備：冬季室內地暖乾燥，攜帶保濕乳液與護唇膏；低溫手機耗電快，行動電源務必隨身手提上機。</li>
+              <li>汗蒸幕專用袋：準備輕便袋裝 Day 5 汗蒸幕所需的乾淨換洗內衣褲、襪子與個人慣用洗沐保養品。</li>
+            </ul>
+          </div>
+
+          <div class="reminder-group">
+            <h3>行程執行注意事項</h3>
+            <ul class="reminder-list">
+              <li>Day 1 抵達仁川 T2 後，於便利商店以韓元現金購買並儲值 T-money，入住後確認室內地暖運作正常。</li>
+              <li>Day 2 北村韓屋村須避開週日公休日，並於每日 17:00 觀光宵禁前完成參觀。</li>
+              <li>Day 3 前往明洞換錢所換匯時，順路實地確認「明洞站 2 號出口」位置，確保集合順利。</li>
+              <li>Day 5 廣藏市場棉被店家多於 18:00 打烊，務必於下午抵達並請店家現場真空壓縮。</li>
+              <li>Day 6 華川冰釣集合務必於 08:50 前抵達明洞站 2 號出口，認明 WishTravel 旗幟。</li>
+              <li>Day 6 晚間整理戰利品並秤重，確認每件託運行李不超過 23 公斤；Day 7 10:00 準時上車送機。</li>
             </ul>
           </div>
         </div>
       </section>
 
-      <!-- 2. 每日行程主面板 -->
-      <div id="panel-itinerary" class="view-panel active">
-        <div id="daysContainer"></div>
-      </div>
-
-      <!-- 3. 待辦清單面板 -->
-      <section id="panel-checklist" class="view-panel" aria-label="行前與每日待辦清單">
+      <!-- 4. 匯率試算面板（僅保留匯率換算） -->
+      <section id="panel-exchange" class="view-panel" aria-label="匯率試算">
         <div class="panel-card">
-          <div class="panel-header">
-            <h2>✅ 行前與每日待辦清單</h2>
-            <button type="button" class="btn btn-google" id="btnResetChecklist" style="min-height:38px; font-size:13px;">↺ 重置預設</button>
-          </div>
+          <h2>匯率試算（KRW ⇄ TWD）</h2>
 
-          <div class="progress-wrap">
-            <div class="progress-meta">
-              <span>完成進度</span>
-              <span id="checkProgressText">0 / 0 (0%)</span>
-            </div>
-            <div class="progress-bar">
-              <div class="progress-fill" id="checkProgressBar"></div>
-            </div>
-          </div>
-
-          <form class="checklist-add-form" id="addCheckForm">
-            <input type="text" class="checklist-input" id="newCheckInput" placeholder="新增自訂待辦（例如：買藥妝、換韓元）..." required />
-            <button type="submit" class="btn btn-primary">＋ 新增</button>
-          </form>
-
-          <div id="checklistGroups"></div>
-        </div>
-      </section>
-
-      <!-- 4. 預估花費面板 -->
-      <section id="panel-budget" class="view-panel" aria-label="預估花費試算">
-        <div class="panel-card">
-          <div class="panel-header">
-            <h2>💰 預估花費與匯率試算</h2>
-            <button type="button" class="btn btn-google" id="btnResetBudget" style="min-height:38px; font-size:13px;">↺ 恢復預設金額</button>
-          </div>
-
-          <div class="budget-controls">
+          <div class="rate-setting-bar">
             <div class="rate-box">
-              <span>匯率設定：1 TWD ≈</span>
-              <input type="number" class="rate-input" id="exchangeRateInput" value="43" min="20" max="80" step="0.5" aria-label="台幣兌韓元匯率" />
-              <span>KRW</span>
+              <label for="exchangeRateInput">目前匯率：1 台幣 (TWD) ＝</label>
+              <input type="number" class="rate-input" id="exchangeRateInput" value="43" min="1" max="100" step="0.5" />
+              <span>韓元 (KRW)</span>
             </div>
+            <button type="button" class="btn btn-google" id="btnResetRate" style="min-height:40px; font-size:13px;">恢復預設匯率 (43)</button>
+          </div>
 
-            <div class="mode-switch" role="group" aria-label="顯示人數切換">
-              <button type="button" class="mode-btn active" id="modePerPerson" data-mode="1">每人預估 (1人)</button>
-              <button type="button" class="mode-btn" id="modeGroup" data-mode="5">全團合計 (5人)</button>
+          <div class="converter-grid">
+            <div class="converter-box">
+              <label for="inputKrw">輸入韓元（KRW）</label>
+              <input type="number" class="currency-input" id="inputKrw" placeholder="例如：10000" min="0" step="1000" inputmode="numeric" />
+            </div>
+            <div class="converter-box">
+              <label for="inputTwd">輸入台幣（TWD）</label>
+              <input type="number" class="currency-input" id="inputTwd" placeholder="例如：1000" min="0" step="100" inputmode="numeric" />
             </div>
           </div>
 
-          <div class="budget-summary-grid">
-            <div class="summary-tile highlight">
-              <div class="summary-label" id="budgetTotalLabel">當地預估總花費（每人）</div>
-              <div class="summary-amount" id="budgetTotalTwd">NT$ 0</div>
-              <div class="summary-sub" id="budgetTotalKrw">約 ₩ 0</div>
-            </div>
-            <div class="summary-tile">
-              <div class="summary-label">交通與包車分攤</div>
-              <div class="summary-amount" id="budgetTransportTwd">NT$ 0</div>
-              <div class="summary-sub" id="budgetTransportKrw">約 ₩ 0</div>
-            </div>
-            <div class="summary-tile">
-              <div class="summary-label">一日團・門票・體驗</div>
-              <div class="summary-amount" id="budgetExpTwd">NT$ 0</div>
-              <div class="summary-sub" id="budgetExpKrw">約 ₩ 0</div>
-            </div>
-            <div class="summary-tile">
-              <div class="summary-label">餐飲與購物預留</div>
-              <div class="summary-amount" id="budgetFoodShopTwd">NT$ 0</div>
-              <div class="summary-sub" id="budgetFoodShopKrw">約 ₩ 0</div>
-            </div>
-          </div>
-
-          <p style="font-size:13px; color:var(--text-muted); margin:0 0 12px;">
-            💡 說明：下表金額皆以<strong>單人（韓元 KRW）</strong>為基準估算，可直接點擊數字框修改，系統會自動儲存並即時換算台幣（不含機票與 6 晚民宿費用，可視需求於最下方兩欄自行填入）。
-          </p>
-
-          <div class="budget-table-wrap">
-            <table class="budget-table">
-              <thead>
-                <tr>
-                  <th>項目與分類</th>
-                  <th style="text-align:right;">每人預估 (KRW)</th>
-                  <th style="text-align:right;" id="colTwdHeader">約台幣 (1人)</th>
-                </tr>
-              </thead>
-              <tbody id="budgetTableBody"></tbody>
-            </table>
-          </div>
+          <h3 class="quick-table-title">常用韓元金額速查（點擊自動帶入）</h3>
+          <div class="quick-rate-grid" id="quickRateGrid"></div>
         </div>
       </section>
 
@@ -1481,7 +1335,7 @@
 
   <script>
     /* ============================================================
-       1. 完整行程資料（忠實對應 7 天 6 夜首爾自由行）
+       1. 完整行程資料（精簡標題・獨立時間・不確定時間改為時段）
     ============================================================ */
     const DAYS_DATA = [
       {
@@ -1489,82 +1343,75 @@
         shortLabel: 'Day 1',
         dateShort: '01/22 五',
         fullDate: 'Day 1｜2027/01/22（五）',
-        title: '台中 ✈️ 仁川 T2 → 包車直達民宿',
-        dayBudgetKrw: 65000,
+        title: '台中飛仁川 T2 → 包車直達民宿',
         items: [
           {
             time: '15:20–15:50',
-            title: '臺中國際機場 T2 報到與託運',
+            title: '機場報到與託運',
             category: 'transport',
             catLabel: '交通',
-            stay: '建議提早 2–2.5 小時抵達',
-            desc: '辦理大韓航空 KE2032 登機報到、託運行李與安檢出境。',
+            stay: '臺中國際機場 T2',
+            desc: '抵達臺中國際機場第二航廈（T2），辦理大韓航空 KE2032 登機報到與行李託運。',
             naverQuery: '',
             googleQuery: '臺中國際機場',
             details: [
-              '航班編號：大韓航空 KE2032（託運行李額度 23kg／人）。',
-              '出發前再次確認：護照、行動電源（務必隨身手提）、韓國網卡／eSIM QR Code、現金與信用卡。'
+              '大韓航空託運行李額度為每人 23 公斤。',
+              '出發前確認護照、隨身行動電源、韓國網卡或 eSIM 及現金卡片皆已備妥。'
             ]
           },
           {
             time: '17:50–21:30',
-            title: '搭乘大韓航空 KE2032 飛往仁川 T2',
+            title: '去程航班 KE2032',
             category: 'transport',
             catLabel: '交通',
-            stay: '飛行約 2 小時 40 分（韓國快 1 小時）',
-            desc: '從臺中國際機場 T2 直飛首爾仁川國際機場第二航廈（T2）。',
+            stay: '飛行約 2 小時 40 分',
+            desc: '搭乘大韓航空 KE2032 由臺中國際機場 T2 直飛首爾仁川國際機場 T2（韓國時間比台灣快 1 小時）。',
             naverQuery: '인천국제공항 제2여객터미널',
             googleQuery: 'Incheon International Airport Terminal 2',
             details: [
-              '機上可先將手機時間調整為韓國時間（UTC+9），並先填妥入境卡（或確認電子入境申報）。',
-              '下機後跟隨「Arrivals / 입국장」指標前往入境審查。'
+              '機上可先將手錶調整為韓國時間，並確認入境資料填寫無誤。'
             ]
           },
           {
-            time: '21:30–22:30',
-            title: '仁川 T2 入境、領網卡與儲值 T-money',
+            time: '晚上',
+            title: '入境與購卡儲值',
             category: 'transport',
             catLabel: '交通',
-            stay: '約 60 分鐘',
-            desc: '完成入境審查、提領行李、領取網卡或開通 eSIM，並於機場 T2 便利商店購買與儲值 T-money 卡。',
-            costNote: '預估 ₩25,000／人（含卡片與儲值）',
+            stay: '仁川國際機場 T2・預計約 1 小時',
+            desc: '辦理入境審查、提領行李、領取網卡或開通 eSIM，並於機場 T2 便利商店購買及使用韓元現金儲值 T-money。',
             naverQuery: '인천국제공항 제2여객터미널',
             googleQuery: 'Incheon Airport Terminal 2',
             details: [
-              'T-money 儲值須使用「韓元現金」，建議先存 20,000～25,000 韓元／人，足夠未來幾天搭地鐵與龍山 02 公車。',
-              '若還沒換韓元，可先在機場換少量現金應急（大額留到 Day 3 明洞換錢所匯率更佳）。'
+              'T-money 儲值須以韓元現金支付，先存妥數日交通使用額度即可。',
+              '大額換匯建議留待 Day 3 前往明洞換錢所辦理。'
             ]
           },
           {
-            time: '22:30–23:45',
-            title: '預約包車（9 人座以上）直達龍山區民宿',
+            time: '晚上',
+            title: '包車前往民宿',
             category: 'transport',
             catLabel: '交通',
-            stay: '車程約 70–75 分鐘',
-            desc: '從仁川 T2 直達龍山區解放村一帶民宿，完美避開當晚演唱會散場與地鐵末班人潮。',
-            costNote: '預估約 ₩28,000～32,000／人（5 人分攤）',
+            stay: '預約 9 人座以上包車・車程約 70–75 分鐘',
+            desc: '搭乘預約包車從仁川 T2 直達龍山區解放村一帶民宿，避開當晚演唱會散場與地鐵末班人潮。',
             naverQuery: '서울 용산구 신흥로14길 6-4',
             googleQuery: 'Seoul Yongsan-gu Sinheung-ro 14-gil 6-4',
             copyAddr: '서울특별시 용산구 신흥로14길 6-4',
             details: [
-              '司機聯絡方式與舉牌／上車點請提前一天在群組確認。',
-              '5 人加上大件行李建議確認車型為 9 人座以上（如 Hyundai Staria 或大型廂型車）。'
+              '預計 22:30 左右上車出發，行前請再次與司機確認接機出口與車牌號碼。'
             ]
           },
           {
-            time: '23:45 後',
-            title: '民宿自助入住 ＆ 附近 CU 超商買宵夜早餐',
+            time: '晚上',
+            title: '民宿入住與採買',
             category: 'stay',
             catLabel: '住宿',
-            stay: '龍山區解放村一帶（房東 Crystal）',
-            desc: '辦理自助入住、確認室內地暖（온돌）運作正常，視需要步行至附近 CU 便利商店採買宵夜、瓶裝水與隔天早餐。',
-            costNote: '預估 ₩10,000／人',
+            stay: '龍山區解放村一帶・房東 Crystal',
+            desc: '預計 23:45 左右辦理自助入住（已提前向房東報備晚間入住），確認室內地暖運作正常，並視需要至附近 CU 便利商店購買宵夜與隔天早餐。',
             naverQuery: '서울 용산구 신흥로14길 6-4',
             googleQuery: 'Seoul Yongsan-gu Sinheung-ro 14-gil 6-4',
             copyAddr: '서울특별시 용산구 신흥로14길 6-4',
             details: [
-              '已提前向房東 Crystal 報備晚間 23:45 左右入住，請於抵達前先存好大門密碼截圖（避免無網路）。',
-              '韓國冬季室內較乾燥，開地暖後可在房內放一杯水或濕毛巾維持濕度。'
+              '開地暖後室內空氣較乾燥，建議在房內放置一杯水或濕毛巾保持濕度。'
             ]
           }
         ]
@@ -1575,112 +1422,105 @@
         dateShort: '01/23 六',
         fullDate: 'Day 2｜2027/01/23（六）',
         title: '景福宮 → 三清洞 → 北村韓屋村 → 仁寺洞 → 東大門',
-        dayBudgetKrw: 72000,
         items: [
           {
-            time: '09:45–10:30',
-            title: '前往「景福宮站 (327)」5 號出口',
+            time: '上午',
+            title: '前往景福宮',
             category: 'transport',
             catLabel: '交通',
-            stay: '龍山 02 社區公車轉地鐵約 45 分鐘',
-            desc: '搭乘龍山 02（용산02）社區公車下山至地鐵站（如淑大入口站／綠莎坪站），轉乘地鐵 3 號線至「景福宮站 (327)」5 號出口。',
+            stay: '龍山 02 公車轉地鐵 3 號線',
+            desc: '搭乘龍山 02（용산02）社區公車轉乘地鐵至「景福宮站 (327)」5 號出口。',
             naverQuery: '경복궁역 5번출구',
             googleQuery: 'Gyeongbokgung Station Exit 5',
             details: [
-              '上車與下車搭乘公車時皆須刷 T-money 卡，30 分鐘內轉乘地鐵可享免費轉乘優惠。'
+              '上下公車皆須刷 T-money 卡，30 分鐘內轉乘地鐵可享轉乘優惠。'
             ]
           },
           {
-            time: '10:30–12:30',
-            title: '參觀 景福宮（경복궁）',
+            time: '上午',
+            title: '景福宮',
             category: 'sight',
             catLabel: '景點',
-            stay: '停留約 2 小時',
-            desc: '首爾最具代表性的朝鮮王朝正宮，感受冬日古宮與北岳山景致。',
-            costNote: '門票 ₩3,000（穿韓服免費；租韓服約 ₩15,000–25,000）',
+            stay: '預計停留約 2 小時',
+            desc: '參觀朝鮮王朝正宮景福宮，可選擇租借韓服享免門票入場，並欣賞守門將交接儀式。',
             naverQuery: '경복궁',
             googleQuery: 'Gyeongbokgung Palace',
             copyAddr: '서울 종로구 사직로 161 경복궁',
             details: [
-              '守門將交接儀式時間：每日 10:00、14:00 於興禮門前廣場舉行（約 20 分鐘）。',
-              '若租借韓服可享免費入場，冬季建議裡面先穿好白色或膚色發熱衣，並搭配毛絨背心／暖暖包。'
+              '興禮門前守門將交接時間為 10:00 與 14:00。',
+              '冬季穿韓服建議內搭淺色發熱衣並隨身準備暖暖包保暖。'
             ]
           },
           {
-            time: '12:30–14:00',
-            title: '三清洞午餐 ＆ 香氛品牌巡禮',
+            time: '午餐',
+            title: '三清洞',
             category: 'food',
             catLabel: '美食',
-            stay: '步行抵達・約 1.5 小時',
-            desc: '從景福宮側門步行至三清洞，品嘗暖胃麵疙瘩或蔘雞湯，飯後順逛韓國人氣香氛旗艦店。',
-            costNote: '午餐預估 ₩15,000–20,000／人',
+            stay: '步行抵達・用餐與逛街',
+            desc: '從景福宮步行至三清洞品嘗麵疙瘩或蔘雞湯，餐後散步逛 Tamburins、Granhand、Nonfiction 等人氣香氛品牌店。',
             naverQuery: '삼청동 수제비',
             googleQuery: 'Samcheongdong Sujebi',
             copyAddr: '서울 종로구 삼청로 101-1',
             details: [
-              '推薦餐廳：三清洞麵疙瘩（삼청동 수제비，米其林必比登推薦）或周邊蔘雞湯名店。',
-              '推薦香氛店：Tamburins（탬버린즈 삼청）、Granhand（그랑핸드）、Nonfiction（논픽션），都在三清洞步行圈內。'
+              '三清洞麵疙瘩（삼청동 수제비）為熱門名店，用餐尖峰時段可能需要候位。',
+              '各香氛品牌旗艦店皆集中在三清洞主街步行範圍內。'
             ]
           },
           {
-            time: '14:00–15:30',
-            title: '散步 北村韓屋村（북촌한옥마을）',
+            time: '下午',
+            title: '北村韓屋村',
             category: 'sight',
             catLabel: '景點',
-            stay: '步行漫遊・約 1.5 小時',
-            desc: '穿梭傳統韓屋巷弄欣賞古典瓦頂與首爾市景，特別安排週六造訪以避開週日巷弄公休日。',
+            stay: '步行漫遊',
+            desc: '散步遊覽傳統韓屋聚落與巷弄景致。行程安排於週六造訪，避開週日巷弄休息日，並於每日 17:00 宵禁前完成參觀。',
             naverQuery: '북촌한옥마을',
             googleQuery: 'Bukchon Hanok Village',
             copyAddr: '서울 종로구 계동길 37',
             details: [
-              '重要規定：北村紅區實施觀光宵禁（每日 17:00 至隔日 10:00 禁止遊客進入），且每週日為巷弄休息日，本行程於週六 15:30 前完成最剛好！',
-              '區域內仍有居民居住，拍照與交談請保持輕聲細語。'
+              '北村紅區每日 17:00 至隔日 10:00 實施觀光宵禁，且週日不開放遊客進入。',
+              '巷弄內仍有當地居民生活，拍照與交談請放輕音量。'
             ]
           },
           {
-            time: '15:30–17:30',
-            title: '仁寺洞（安國站周邊）文創與傳統茶屋',
+            time: '下午',
+            title: '仁寺洞',
             category: 'sight',
             catLabel: '景點',
-            stay: '步行約 10 分鐘抵達・停留 2 小時',
-            desc: '逛森吉街（人人廣場 Ssamziegil）、特色文創伴手禮，並找間韓屋傳統茶屋喝熱五味子茶或柚子茶歇腳。',
-            costNote: '下午茶預估 ₩10,000／人',
+            stay: '步行至安國站周邊',
+            desc: '步行前往仁寺洞（安國站周邊）逛森吉街文創小店，並找間傳統韓屋茶屋享用熱茶下午茶。',
             naverQuery: '인사동 쌈지길',
             googleQuery: 'Insadong Ssamziegil',
             copyAddr: '서울 종로구 인사동길 44',
             details: [
-              '推薦停留：森吉街（쌈지길）螺旋步道、你好仁寺洞（안녕인사동）商場。',
-              '冬季下午氣溫下降快，適合在傳統茶屋喝熱茶與吃韓菓（藥果、年糕）回暖。'
+              '可順遊森吉街（쌈지길）與你好仁寺洞（안녕인사동）商場。'
             ]
           },
           {
-            time: '17:30–20:30',
-            title: '東大門：陳玉華一隻雞 ＆ DDP 夜景逛街',
+            time: '晚餐',
+            title: '東大門',
             category: 'food',
             catLabel: '美食',
-            stay: '地鐵 421/128 東大門站・約 3 小時',
-            desc: '晚餐大啖熱騰騰的陳玉華奶奶元祖一隻雞，飽餐後散步至東大門設計廣場（DDP）看流線建築夜景與周邊商場逛街。',
-            costNote: '晚餐預估 ₩20,000／人',
+            stay: '地鐵東大門站 (421/128)',
+            desc: '搭車前往東大門品嘗陳玉華奶奶元祖一隻雞，飯後散步欣賞東大門設計廣場（DDP）夜景與周邊逛街。',
             naverQuery: '진옥화할매원조닭한마리',
             googleQuery: 'Jin Ok-hwa Original Chicken Restaurant',
             copyAddr: '서울 종로구 종로40가길 18',
             details: [
-              '陳玉華一隻雞（진옥화할매원조닭한마리）必點加料：年糕（떡사리）、馬鈴薯（감자사리），最後一定要加點刀削麵（칼국수）吸飽雞湯精華！',
-              '5 人建議點 2～3 隻雞分食；週六晚餐熱門時段建議先抽號碼牌。',
-              '飯後步行約 10 分鐘可達 DDP（동대문디자인플라자）與現代百貨 Outlet。'
+              '陳玉華一隻雞推薦加點年糕、馬鈴薯與刀削麵收尾；週六晚餐建議提早抽號碼牌。',
+              '餐後步行約 10 分鐘可達 DDP（동대문디자인플라자）與現代百貨 Outlet。'
             ]
           },
           {
-            time: '20:30–21:15',
-            title: '搭地鐵 4 號線轉龍山 02 返回民宿',
+            time: '晚上',
+            title: '返回民宿',
             category: 'transport',
             catLabel: '交通',
-            stay: '車程約 45 分鐘',
-            desc: '從東大門站搭地鐵 4 號線直達「淑大入口站 (427)」，出站轉搭龍山 02 社區公車回到民宿休息。',
+            stay: '地鐵 4 號線轉龍山 02 公車',
+            desc: '搭乘地鐵 4 號線直達「淑大入口站」，出站轉搭龍山 02 社區公車返回龍山民宿休息。',
             naverQuery: '숙대입구역',
             googleQuery: 'Sookmyung Women\'s Univ Station',
             details: [
-              '若逛街提袋較重或太累，亦可從東大門叫大型計程車（Venti）直接回解放村民宿。'
+              '若逛街戰利品較多，亦可叫大型計程車（Venti）直接返回民宿。'
             ]
           }
         ]
@@ -1691,83 +1531,76 @@
         dateShort: '01/24 日',
         fullDate: 'Day 3｜2027/01/24（日）',
         title: '明洞 → 聖水洞 → 弘大（2 號線一線到底）',
-        dayBudgetKrw: 115000,
         items: [
           {
-            time: '09:30–10:00',
-            title: '前往「明洞站 (424)」',
+            time: '上午',
+            title: '前往明洞',
             category: 'transport',
             catLabel: '交通',
-            stay: '龍山 02 轉地鐵 4 號線約 30 分鐘',
-            desc: '從民宿搭龍山 02 公車下山至淑大入口站，搭地鐵 4 號線僅 3 站即達明洞站。',
+            stay: '龍山 02 公車轉地鐵 4 號線',
+            desc: '搭龍山 02 公車下山轉乘地鐵 4 號線至「明洞站 (424)」。',
             naverQuery: '명동역 2번출구',
             googleQuery: 'Myeongdong Station Exit 2',
             details: [
-              '記得帶上要換匯的台幣現鈔、護照正本（換錢與退稅皆須出示護照）。'
+              '出門記得攜帶護照正本（換匯與退稅皆須出示）。'
             ]
           },
           {
-            time: '10:00–12:30',
-            title: '明洞換匯・探勘集合點・Olive Young／大創旗艦店',
+            time: '上午',
+            title: '明洞換匯與逛街',
             category: 'shop',
             catLabel: '購物',
-            stay: '停留約 2.5 小時（含午餐）',
-            desc: '至明洞大使館／一品香換錢所換匯，順路實地確認「明洞站 2 號出口」集合點位置（Day 6 華川冰釣要在此集合），再逛 12 層樓大創旗艦店與 Olive Young 並吃午餐。',
-            costNote: '午餐預估 ₩15,000／人（購物依個人預算）',
+            stay: '明洞商圈・含午餐',
+            desc: '至明洞換錢所換匯，順路實地探勘「明洞站 2 號出口」集合點位置，逛 Olive Young 與 12 層大創旗艦店並於周邊用午餐。',
             naverQuery: '명동 다이소 본점',
             googleQuery: 'Daiso Myeongdong Station Branch',
             copyAddr: '서울 중구 퇴계로 134-1',
             details: [
-              '重要任務：務必順路走一趟「明洞站 2 號出口（명동역 2번출구）」熟悉路線，確保 Day 4 滑雪與 Day 6 華川冰釣集合零失誤！',
-              '換錢所推薦：大使館前換錢所（대사관앞환전소）、一品香換錢所（일품향환전소），帶護照即可。',
-              '明洞午餐推薦：明洞餃子（명동교자）、神仙雪濃湯（신선설농탕）或王妃家烤肉。'
+              '務必確認「明洞站 2 號出口」位置，方便 Day 6 華川冰釣一早準時集合。',
+              '換錢所可前往大使館前換錢所或一品香換錢所；午餐推薦明洞餃子或神仙雪濃湯。'
             ]
           },
           {
-            time: '12:30–16:30',
-            title: '聖水洞（성수동）潮牌・咖啡廳・香氛旗艦店',
+            time: '下午',
+            title: '聖水洞',
             category: 'shop',
             catLabel: '購物',
-            stay: '乙支路入口搭 2 號線直達・約 4 小時',
-            desc: '從明洞步行至「乙支路入口站 (202)」搭地鐵 2 號線直達聖水站（211），深度逛首爾最夯潮流街區、快閃店與設計咖啡廳。',
-            costNote: '咖啡甜點預估 ₩12,000／人',
+            stay: '乙支路入口站搭 2 號線直達聖水站',
+            desc: '從「乙支路入口站」搭地鐵 2 號線直達聖水站，逛潮牌快閃店、特色設計咖啡廳與香氛旗艦店。',
             naverQuery: '성수동 카페거리',
             googleQuery: 'Seongsu-dong Cafe Street',
             copyAddr: '서울 성동구 연무장길',
             details: [
-              '聖水站 3 號與 4 號出口周邊（演武場街 연무장길）最集中：Dior 聖水概念店、Tamburins、Matin Kim、Mardi Mercredi、Olive Young N 聖水旗艦店。',
-              '人氣麵包／咖啡：大林倉庫（대림창고）、自然島鹽麵包（자연도소금빵）、Onion 聖水店。'
+              '聖水站 3、4 號出口周邊（演武場街）最集中，包含 Dior 概念店、Tamburins、Matin Kim 與多間人氣鹽麵包咖啡廳。'
             ]
           },
           {
-            time: '16:30–21:00',
-            title: '弘大主街 ＆ 延南洞逛街＋韓式烤肉晚餐',
+            time: '晚餐',
+            title: '弘大與延南洞',
             category: 'food',
             catLabel: '美食',
-            stay: '2 號線直達弘大入口站・約 4.5 小時',
-            desc: '繼續搭乘地鐵 2 號線一路直達「弘大入口站 (239)」，逛弘大熱鬧主街與文青風延南洞，晚餐大口吃正宗韓式烤肉。',
-            costNote: '烤肉晚餐預估 ₩25,000–30,000／人',
+            stay: '地鐵 2 號線直達弘大入口站',
+            desc: '續搭地鐵 2 號線一線直達「弘大入口站」，逛弘大熱鬧主街與文青風延南洞，晚餐品嘗正宗韓式烤肉。',
             naverQuery: '홍대입구역 9번출구',
             googleQuery: 'Hongik University Station',
             copyAddr: '서울 마포구 양화로 160',
             details: [
-              '弘大入口站 3 號出口為延南洞（京義線林蔭道）；8、9 號出口為弘大主街與逛街區。',
-              '烤肉推薦：小豬存錢筒石頭烤肉、肉典食堂、熟成度或弘大周邊人氣豬五花烤肉店。',
-              '明天 Day 4 需 06:30 早起參加滑雪團，今晚建議不要太晚睡喔！'
+              '3 號出口為延南洞商圈，8、9 號出口為弘大主街與逛街區。',
+              '隔天滑雪需早起出發，建議晚餐後早點返回休息。'
             ]
           },
           {
-            time: '21:00–21:45',
-            title: '返回龍山區民宿休息',
+            time: '晚上',
+            title: '返回民宿',
             category: 'transport',
             catLabel: '交通',
-            stay: '車程約 35–45 分鐘',
-            desc: '可搭地鐵轉乘回淑大入口站，或 5 人直接叫 Kakao T 大型計程車（Venti）舒適返家，保留體力迎接隔天滑雪。',
+            stay: '地鐵轉乘或大型計程車',
+            desc: '搭地鐵轉乘回淑大入口站，或直接叫大型計程車返回龍山民宿。',
             naverQuery: '서울 용산구 신흥로14길 6-4',
             googleQuery: 'Seoul Yongsan-gu Sinheung-ro 14-gil 6-4',
             copyAddr: '서울특별시 용산구 신흥로14길 6-4',
             details: [
-              '回民宿後先整理明天滑雪服裝：內層排汗發熱衣、厚長襪（建議過小腿防雪靴磨腳）、防水手套、暖暖包。'
+              '睡前先整理好隔天滑雪裝備（發熱衣、厚長襪、防水手套、毛帽與暖暖包）。'
             ]
           }
         ]
@@ -1777,65 +1610,60 @@
         shortLabel: 'Day 4',
         dateShort: '01/25 一',
         fullDate: 'Day 4｜2027/01/25（一）',
-        title: '【一日團】韓國滑雪體驗',
-        dayBudgetKrw: 155000,
+        title: '韓國滑雪一日團',
         items: [
           {
-            time: '06:30–07:15',
-            title: '早起出發前往滑雪團市區集合點',
+            time: '上午',
+            title: '前往滑雪集合點',
             category: 'transport',
             catLabel: '交通',
             stay: '建議叫大型車或 2 台計程車',
-            desc: '清晨氣溫低且時間緊湊，建議從民宿直接叫 Kakao T 大型車（Venti）或 2 台一般計程車直達市區集合點（建議選明洞）。',
-            costNote: '計程車分攤約 ₩5,000／人',
+            desc: '清晨早起出發，建議直接叫大型車或 2 台計程車前往滑雪團市區集合點（建議選擇明洞）。',
             naverQuery: '명동역',
             googleQuery: 'Myeongdong Station',
             details: [
-              '確切上車時間與出口位置，請於前晚再次核對阿母下單的滑雪一日團確認信／憑證。',
-              '早餐可先在民宿吃完前一天買的超商麵包／飯糰，或帶上車吃。'
+              '確切出發與集合時間請於前晚再次確認阿母下單的行程明細。',
+              '建議先於民宿吃完超商早餐，或帶上專車享用。'
             ]
           },
           {
-            time: '07:30–17:00',
-            title: '參加韓國滑雪一日團（平日人潮較少）',
+            time: '上午至下午',
+            title: '韓國滑雪一日團',
             category: 'exp',
             catLabel: '體驗',
-            stay: '全日體驗（約 9.5 小時）',
-            desc: '週一平日進雪場排隊與人潮少很多！體驗穿戴雪具、基礎滑雪教學與雪道暢滑樂趣。',
-            costNote: '團費＋雪場午餐預估 ₩125,000／人',
+            stay: '全日滑雪體驗（平日人潮較少）',
+            desc: '參加滑雪一日團體驗穿戴雪具、基礎滑雪教學與雪道暢滑，確切雪場與上下車時間依阿母下單明細為準。',
             naverQuery: '비발디파크 스키장',
             googleQuery: 'Korea Ski Resort',
             details: [
-              '確切雪場（如大明維瓦第、伊利希安江村、芝山等）與上下車時間，以阿母最終下單明細為準。',
-              '滑雪必備小物：防水手套（雪場未必附贈或需自購）、防風脖圍、毛帽、護目鏡／墨鏡、厚長襪（避免穿短襪磨小腿）、小斜背包放手機與護唇膏。',
-              '手機在低溫容易掉電，建議在手機殼背面貼一個暖暖包或放內側口袋保暖。'
+              '滑雪建議配戴防水手套、防風脖圍、毛帽與厚長襪（過小腿防雪靴磨腳）。',
+              '低溫環境手機電量掉得快，建議放於內側保暖口袋或貼上暖暖包。'
             ]
           },
           {
-            time: '17:30–19:30',
-            title: '市區解散・暖呼呼韓式鍋物晚餐',
+            time: '晚餐',
+            title: '市區鍋物',
             category: 'food',
             catLabel: '美食',
-            stay: '用餐約 1.5–2 小時',
-            desc: '滑雪消耗大量體力，返回市區解散後立刻來一鍋熱騰騰的馬鈴薯排骨湯、蔘雞湯或部隊鍋補充能量！',
-            costNote: '晚餐預估 ₩20,000／人',
+            stay: '返抵市區解散後用餐',
+            desc: '滑雪返抵市區解散後，就近享用熱呼呼的馬鈴薯排骨湯、蔘雞湯或部隊鍋補充體力。',
             naverQuery: '명동 감자탕',
             googleQuery: 'Myeongdong Gamjatang',
             details: [
-              '依解散地點（明洞／弘大／東大門）就近找高評分鍋物店，點餐時可依大家口味調整辣度（不吃辣推薦蔘雞湯、雪濃湯或清燉一隻雞）。'
+              '可依解散地點（明洞、弘大或東大門）彈性挑選鍋物店，不吃辣可點蔘雞湯或雪濃湯。'
             ]
           },
           {
-            time: '20:00 後',
-            title: '回民宿泡熱水澡・打包隔天汗蒸幕衣物',
+            time: '晚上',
+            title: '回民宿休息',
             category: 'stay',
             catLabel: '住宿',
-            stay: '舒緩肌肉・早點休息',
-            desc: '洗個熱水澡放鬆大腿與肩頸肌肉，順手打包明天去高陽 AQUAFIELD 汗蒸幕所需的乾淨貼身衣物與保養品。',
+            stay: '放鬆肌肉・整理隔日衣物',
+            desc: '返回民宿泡熱水澡舒緩滑雪後的肌肉疲勞，並整理隔天前往汗蒸幕的換洗衣物。',
             naverQuery: '서울 용산구 신흥로14길 6-4',
             googleQuery: 'Seoul Yongsan-gu Sinheung-ro 14-gil 6-4',
             details: [
-              '汗蒸幕必帶清單：乾淨換洗內衣褲、襪子、個人慣用洗面乳／保養品／護髮油、隱形眼鏡盒（館內會提供汗蒸服與毛巾）。'
+              '汗蒸幕館內提供汗蒸服與毛巾，僅須自備乾淨貼身換洗衣物與個人保養品。'
             ]
           }
         ]
@@ -1845,97 +1673,91 @@
         shortLabel: 'Day 5',
         dateShort: '01/26 二',
         fullDate: 'Day 5｜2027/01/26（二）',
-        title: '高陽 AQUAFIELD 汗蒸幕 → 廣藏市場買棉被 →（選配）首爾廣場溜冰場',
-        dayBudgetKrw: 148000,
+        title: '高陽 AQUAFIELD 汗蒸幕 → 廣藏市場 → 首爾廣場溜冰場',
         items: [
           {
-            time: '08:50–10:00',
-            title: '前往 Starfield 高陽（三松站 318）',
+            time: '上午',
+            title: '前往 Starfield 高陽',
             category: 'transport',
             catLabel: '交通',
-            stay: '地鐵約 70 分鐘',
-            desc: '搭龍山 02 社區公車轉地鐵 3 號線至「三松站 (318)」3 號出口步行約 10 分鐘（或轉乘 705 號公車直達 Starfield 高陽）。',
+            stay: '地鐵 3 號線三松站 (318)',
+            desc: '搭龍山 02 公車轉地鐵 3 號線至「三松站 (318)」，出站步行或轉搭 705 號公車直達 Starfield 高陽。',
             naverQuery: '스타필드 고양',
             googleQuery: 'Starfield Goyang',
             copyAddr: '경기 고양시 덕양구 고양대로 1955',
             details: [
-              '三松站 3 號出口直走到底即可看到巨大的 Starfield 高陽商場；若不想吹冷風可搭公車 2 站直達門口。'
+              '三松站 3 號出口直走步行約 10 分鐘，天冷時可搭公車 2 站直達門口。'
             ]
           },
           {
-            time: '10:00–13:30',
-            title: '高陽 AQUAFIELD 汗蒸幕（아쿠아필드 고양）',
+            time: '上午',
+            title: '高陽 AQUAFIELD 汗蒸幕',
             category: 'exp',
             catLabel: '體驗',
-            stay: '10:00 開門入場・停留 3.5 小時',
-            desc: '滑雪隔天排乳酸最完美行程！10:00 開門即入場最寬敞舒適，享受男女裸湯、360 度雲朵房、黃土房、炭窯房等各式主題汗蒸房，並在館內享用午餐、甜米露與烤雞蛋。',
-            costNote: '門票＋館內餐飲預估 ₩40,000／人',
+            stay: '10:00 開門入場・含館內午餐',
+            desc: '10:00 開門即入場最寬敞舒適！享受泡湯與各式主題汗蒸房排解滑雪乳酸，並於館內享用午餐、冰涼甜米露與烤雞蛋。',
             naverQuery: '스타필드 고양 아쿠아필드',
             googleQuery: 'Aquafield Goyang',
             copyAddr: '경기 고양시 덕양구 고양대로 1955 4층',
             details: [
-              '位於 Starfield 高陽 4 樓，入場使用手環感應消費，離場時再一併結帳。',
-              '經典必吃：冰涼甜米露（식혜）＋敲額頭烤雞蛋（맥반석 계란），館內美食街也有拉麵、海帶湯與豬排飯。',
-              '建議預先在網路平台確認優惠券，或現場購票（入場含 6 小時使用時間）。'
+              '位於 Starfield 高陽 4 樓，館內全程使用感應手環記帳，離場時統一結算。',
+              '人氣必體驗：360 度雲朵房、黃土房、炭窯房，並搭配甜米露（식혜）與烤雞蛋。'
             ]
           },
           {
-            time: '13:30–15:00',
-            title: '順逛 Starfield 高陽大型室內商場',
+            time: '下午',
+            title: 'Starfield 高陽',
             category: 'shop',
             catLabel: '購物',
-            stay: '停留約 1.5 小時',
-            desc: '汗蒸完身體暖呼呼，直接在超大室內商場吹暖氣逛街、逛 No Brand／PK Market 或買伴手禮零食。',
+            stay: '大型室內商場逛街',
+            desc: '汗蒸結束後直接在大型室內商場吹暖氣逛街，順道採買零食與伴手禮。',
             naverQuery: '스타필드 고양',
             googleQuery: 'Starfield Goyang',
             details: [
-              '商場內品牌齊全（Kakao Friends、ZARA、運動品牌、No Brand 超市等），且全程室內完全不怕寒風。'
+              '商場內設有 No Brand 超市、服飾運動品牌與各類咖啡甜點店，全程室內免受寒風吹襲。'
             ]
           },
           {
-            time: '15:00–16:00',
-            title: '搭地鐵前往廣藏市場（鐘路 5 街站）',
+            time: '下午',
+            title: '前往廣藏市場',
             category: 'transport',
             catLabel: '交通',
-            stay: '車程約 60 分鐘',
-            desc: '從三松站搭地鐵 3 號線至「鐘路 3 街站」，轉乘地鐵 1 號線至「鐘路 5 街站 (129)」8 號出口步行即達廣藏市場。',
+            stay: '地鐵 3 號線轉 1 號線鐘路 5 街站',
+            desc: '從三松站搭地鐵 3 號線轉乘 1 號線至「鐘路 5 街站」，步行前往廣藏市場。',
             naverQuery: '종로5가역 8번출구',
             googleQuery: 'Jongno 5-ga Station Exit 8',
             details: [
-              '廣藏市場棉被店家多於 18:00 打烊，請留意時間務必在 16:00 前後抵達！'
+              '廣藏市場棉被店家多於 18:00 打烊，建議下午提早出發留足挑選時間。'
             ]
           },
           {
-            time: '16:00–17:45',
-            title: '廣藏市場買韓國棉被 ＆ 傳統小吃巡禮',
+            time: '下午',
+            title: '廣藏市場',
             category: 'shop',
             catLabel: '購物',
-            stay: '務必於 18:00 棉被店打烊前完成',
-            desc: '直攻廣藏市場棉被街挑選四季被／冬被，並現場請店家免費真空壓縮！採買完大吃綠豆煎餅、糯米麻花捲、生牛肉與紫菜飯捲。',
-            costNote: '棉被約 ₩50,000–70,000／件；小吃約 ₩15,000／人',
+            stay: '18:00 前採買棉被・品嘗小吃',
+            desc: '於廣藏市場挑選韓國棉被並請店家現場真空壓縮（大韓航空 23 公斤託運額度充裕），隨後品嘗綠豆煎餅、糯米麻花捲與生牛肉。',
             naverQuery: '광장시장',
             googleQuery: 'Gwangjang Market',
             copyAddr: '서울 종로구 창경궁로 88',
             details: [
-              '買棉被攻略：熱門店家（如 169 號、88 號等）多會講中文，現金付款通常可談小優惠，務必請老闆「現場真空壓縮」縮小體積。',
-              '行李額度無憂：大韓航空託運行李有 23 公斤額度，壓縮後的棉被非常輕便好裝箱！',
-              '必吃美食：順熙家綠豆煎餅（순희네 빈대떡）、廣藏市場糯米麻花捲（광장시장 찹쌀꽈배기）、富村生牛肉（부촌육회）。'
+              '棉被店家多於 18:00 打烊，務必優先購買並現場免費真空壓縮。',
+              '人氣美食推薦：順熙家綠豆煎餅、市場入口糯米麻花捲、富村生牛肉。'
             ]
           },
           {
-            time: '18:15–20:30',
-            title: '【選配】首爾廣場戶外溜冰場 或 載棉被回民宿',
+            time: '晚上',
+            title: '首爾廣場溜冰場（選配）',
             category: 'opt',
             catLabel: '選配',
             stay: '視體力與棉被體積彈性調整',
-            desc: '若體力充沛，可至市政廳前的「首爾廣場戶外溜冰場」感受冬季限定氛圍（入場費超親民）；若手上棉被較多，建議直接叫大型車先載棉被回民宿休息。',
-            costNote: '溜冰場門票僅 ₩1,000／小時（含租鞋）',
+            desc: '視體力與手上棉被體積決定是否前往市政廳前的首爾廣場戶外溜冰場，或直接叫大型車將棉被載回民宿休息。',
             naverQuery: '서울광장 스케이트장',
             googleQuery: 'Seoul Plaza Ice Skating Rink',
             copyAddr: '서울 중구 을지로 12 서울광장',
             details: [
-              '首爾廣場溜冰場（市廳站 5 號出口）入場需配戴手套（現場也可購買），每次體驗 1 小時含冰鞋與安全帽僅 ₩1,000。',
-              '備案：若買了 3 件以上棉被，直接用 Kakao T 叫大型車（Venti）回龍山民宿放戰利品，再到附近解放村吃晚餐小酌也很愜意！'
+              '首爾廣場溜冰場（市廳站 5 號出口）入場滑冰規定須配戴手套。',
+              '備案：若採買棉被較多，建議直接叫大型計程車回龍山民宿放戰利品並就近用餐。'
             ]
           }
         ]
@@ -1945,72 +1767,64 @@
         shortLabel: 'Day 6',
         dateShort: '01/27 三',
         fullDate: 'Day 6｜2027/01/27（三）',
-        title: '【已預訂】華川山鱒魚冰釣慶典 → 首爾站樂天超市補貨',
-        dayBudgetKrw: 165000,
+        title: '華川山鱒魚冰釣慶典 → 首爾站樂天超市',
         items: [
           {
-            time: '08:15–08:45',
-            title: '準時抵達「明洞站 2 號出口」集合',
+            time: '08:50 前',
+            title: '明洞集合報到',
             category: 'transport',
             catLabel: '交通',
-            stay: '務必於 08:50 前抵達',
-            desc: '叫大型計程車或搭地鐵 4 號線前往「明洞站 2 號出口」，現場尋找 <strong>WishTravel 旗幟</strong> 報到集合。',
-            costNote: '計程車分攤約 ₩4,000／人',
+            stay: '明洞站 2 號出口・認明 WishTravel 旗幟',
+            desc: '叫大型計程車或搭車前往集合點，務必於 08:50 前抵達地鐵 4 號線「明洞站 2 號出口」並尋找 WishTravel 旗幟報到。',
             naverQuery: '명동역 2번출구',
             googleQuery: 'Myeongdong Station Exit 2',
             copyAddr: '서울 중구 퇴계로 지하 126 명동역 2번출구',
             details: [
-              '準時關鍵：一日遊專車逾時不候，務必於 08:50 前抵達明洞站 2 號出口並認明 WishTravel 旗幟！',
-              '出門前再次檢查：護照（晚上樂天超市退稅要用！）、KKday 憑證、足底暖暖包、厚手套、毛帽。'
+              '一日遊專車準時發車不等人，請提早出門預留交通緩衝。',
+              '今日晚上將前往樂天超市，出門務必隨身攜帶護照正本以便退稅。'
             ]
           },
           {
             time: '09:00–18:00',
-            title: '【已預訂】KKday 華川山鱒魚慶典一日遊（套餐 A）',
+            title: '華川山鱒魚慶典',
             category: 'exp',
             catLabel: '體驗',
-            stay: '全日慶典體驗（約 9 小時）',
-            desc: '前進江原道華川體驗世界級冬季慶典！冰釣山鱒魚、現場烤魚品嘗、冰橇、滑雪橇與夢幻室內冰雕廣場一次玩足。',
-            costNote: '套餐 A 費用＋當地飲食預估 ₩85,000／人',
+            stay: '已預訂 KKday 一日遊（套餐 A）',
+            desc: '參加 KKday 華川山鱒魚慶典一日遊（套餐 A），體驗冰釣山鱒魚、現場烤魚、滑冰橇、滑雪橇與參觀室內冰雕廣場。',
             naverQuery: '화천 산천어축제',
             googleQuery: 'Hwacheon Sancheoneo Ice Festival',
             copyAddr: '강원 화천군 화천읍 산천어길 137',
             details: [
-              '極寒裝備警告：華川位於山區冰湖上，氣溫常比首爾低 5–8°C！腳底直接踩在冰面上極易凍僵，<strong>務必貼足底暖暖包＋穿厚底防滑靴＋戴手套毛帽</strong>。',
-              '套餐 A 亮點：冰釣山鱒魚（釣到可交給現場烤魚區烤來吃）、滑冰橇、滑雪橇、參觀室內冰雕廣場。',
-              '手機與相機電池在冰湖上掉電飛快，務必帶足行動電源。'
+              '極寒地區警告：站在冰湖上腳底極易冰冷，務必貼妥足底暖暖包，並戴上手套與毛帽。',
+              '請備妥充足電量的行動電源，避免低溫造成手機快速掉電。'
             ]
           },
           {
-            time: '18:30–20:30',
-            title: '首爾站樂天超市（ZETTAPLEX）最後大掃貨',
+            time: '晚上',
+            title: '樂天超市採買',
             category: 'shop',
             catLabel: '購物',
-            stay: '停留約 2 小時・現場即時退稅',
-            desc: '返抵市區後直奔首爾站樂天超市 ZETTAPLEX 旗艦店，把海苔、拉麵、杏仁果、餅乾與泡菜伴手禮一次買齊，並辦理現場即時退稅。',
-            costNote: '伴手禮預留 ₩70,000／人',
+            stay: '首爾站 ZETTAPLEX・現場即時退稅',
+            desc: '返抵市區後前往首爾站樂天超市（ZETTAPLEX）進行最後伴手禮補貨，結帳時出示護照辦理現場即時退稅。',
             naverQuery: '롯데마트 제타플렉스 서울역점',
             googleQuery: 'Lotte Mart ZETTAPLEX Seoul Station',
             copyAddr: '서울 중구 한강대로 405 롯데마트 서울역점',
             details: [
-              '結帳提醒：滿 ₩15,000 即可退稅，走「Tax Free 專用結帳櫃檯」出示<strong>護照正本</strong>即可直接扣抵稅額（最省事！）。',
-              '超市提供免費紙箱與膠帶打包區，也有投幣置物櫃可寄放隨身大包。',
-              '晚餐可順道在首爾站美食街或買回民宿搭配超商宵夜享用。'
+              '結帳走 Tax Free 專用通道並出示護照正本即可直接免稅結帳。',
+              '賣場旁設有免費紙箱與膠帶打包區，方便裝箱固定伴手禮。'
             ]
           },
           {
-            time: '20:30–22:30',
-            title: '搭計程車載戰利品回民宿 ＆ 行李打包秤重',
+            time: '晚上',
+            title: '回民宿打包',
             category: 'stay',
             catLabel: '住宿',
-            stay: '首爾站距龍山區民宿僅約 10 分鐘車程',
-            desc: '滿載戰利品從首爾站搭計程車快速返回民宿，整理 7 天所有戰利品、分類退稅單據，並確認每件託運行李不超過 23 公斤。',
-            costNote: '計程車分攤約 ₩3,000／人',
+            stay: '計程車返民宿・整理行李秤重',
+            desc: '搭計程車將戰利品載回龍山民宿，整理打包全部行李並確認每件託運重量不超過 23 公斤。',
             naverQuery: '서울 용산구 신흥로14길 6-4',
             googleQuery: 'Seoul Yongsan-gu Sinheung-ro 14-gil 6-4',
             details: [
-              '打包檢查：液體／膏狀／泡菜／棉被裝入託運行李；行動電源、鋰電池、護照、退稅單與貴重物品放隨身手提袋。',
-              '單件託運行李上限 23kg，重物可平均分配到 5 個人的行李箱中。'
+              '液體、膏狀保養品、泡菜與棉被皆放入託運行李；行動電源、護照與退稅單請置於隨身手提袋。'
             ]
           }
         ]
@@ -2020,64 +1834,60 @@
         shortLabel: 'Day 7',
         dateShort: '01/28 四',
         fullDate: 'Day 7｜2027/01/28（四）',
-        title: '提早退房 → 包車送機 ✈️ 台中',
-        dayBudgetKrw: 45000,
+        title: '提早退房 → 包車送機返台中',
         items: [
           {
-            time: '08:30–09:50',
-            title: '早餐・最後檢查證件與行李下樓',
+            time: '上午',
+            title: '退房準備',
             category: 'stay',
             catLabel: '住宿',
-            stay: '退房準備（規定 11:00，提前於 10:00 退房）',
-            desc: '悠閒吃早餐、巡視每個房間與浴室插座有無遺漏物品（充電器、護照、退稅單、棉被袋），並依房東指示簡易垃圾分類，將行李搬至樓下集合。',
+            stay: '配合班機提前於 10:00 退房',
+            desc: '起床享用早餐，最後檢查護照、退稅單、充電器與隨身物品，關閉室內電器地暖並將行李搬至樓下集合。',
             naverQuery: '서울 용산구 신흥로14길 6-4',
             googleQuery: 'Seoul Yongsan-gu Sinheung-ro 14-gil 6-4',
             details: [
-              '離開前傳訊息向房東 Crystal 告知已退房並確認大門已上鎖、地暖與電器皆已關閉。'
+              '民宿規定退房時間為 11:00，配合 14:15 班機提前於 10:00 退房，離開時傳訊告知房東 Crystal。'
             ]
           },
           {
-            time: '10:00 準時上車',
-            title: '預約包車由民宿樓下直奔仁川國際機場 T2',
+            time: '10:00',
+            title: '包車前往機場',
             category: 'transport',
             catLabel: '交通',
-            stay: '車程約 70–90 分鐘',
-            desc: '準時搭上預約包車直奔仁川機場 T2。因回程班機為 14:15，早上不另排漢南洞行程，留足充裕時間辦理退稅與報到。',
-            costNote: '包車分攤預估 ₩30,000／人',
+            stay: '預約包車直達仁川 T2・車程約 70–90 分鐘',
+            desc: '準時於民宿樓上車搭乘預約包車直奔仁川國際機場 T2。因回程班機為 14:15，上午不另排逛街行程以留足機場作業時間。',
             naverQuery: '인천국제공항 제2여객터미널',
             googleQuery: 'Incheon International Airport Terminal 2',
             copyAddr: '인천 중구 제2터미널대로 446 인천국제공항 제2여객터미널',
             details: [
-              '10:00 出發約 11:15–11:30 抵達仁川 T2，距離起飛有近 3 小時，可從容完成退稅、託運與免稅店採買。'
+              '預計 11:15 至 11:30 之間抵達仁川第二航廈。'
             ]
           },
           {
-            time: '11:15–13:30',
-            title: '仁川 T2 自助退稅・大韓航空託運・免稅店',
+            time: '中午',
+            title: '機場退稅與託運',
             category: 'transport',
             catLabel: '交通',
-            stay: '約 2 小時 15 分鐘',
-            desc: '先至出境大廳自助退稅機（Kiosk）掃描護照與退稅單，再辦理大韓航空 KE2031 託運、出境安檢，入關後領取退稅金並逛免稅店。',
-            costNote: '機場餐飲／免稅預留 ₩15,000／人',
+            stay: '仁川國際機場 T2',
+            desc: '抵達仁川 T2 後辦理自助退稅機（Kiosk）掃描、大韓航空 KE2031 行李託運、出境安檢與逛免稅店。',
             naverQuery: '인천국제공항 제2여객터미널',
             googleQuery: 'Incheon International Airport Terminal 2',
             details: [
-              '退稅順序提醒：若單筆退稅金額超過 ₩75,000 可能需要海關查驗商品，請「先去退稅機掃描確認，再去託運行李」！',
-              'T-money 卡片若未來還要來韓國可直接留存；若不留存，可於機場超商把餘額全數花完買零食或飲料。',
-              '大韓航空 T2 設有自助報到機（Self Check-in）與自助行李託運（Self Bag Drop），動線快速順暢。'
+              '託運行李前請先於出境大廳退稅機（Kiosk）完成退稅單掃描，入關後再領取退稅。',
+              'T-money 卡若不留存，可於機場便利商店將剩餘儲值金花完。'
             ]
           },
           {
             time: '14:15–16:25',
-            title: '搭乘大韓航空 KE2031 飛返臺中國際機場 T2',
+            title: '回程航班 KE2031',
             category: 'transport',
             catLabel: '交通',
-            stay: '飛行約 3 小時 10 分（台灣慢 1 小時）',
-            desc: '帶著滿滿戰利品與首爾冬日回憶平安返抵臺中國際機場 T2，結束完美的 7 天 6 夜旅程！',
+            stay: '飛行約 3 小時 10 分',
+            desc: '搭乘大韓航空 KE2031 平安飛返臺中國際機場 T2，結束七天六夜首爾賞雪旅程。',
             naverQuery: '',
             googleQuery: '臺中國際機場',
             details: [
-              '入境台灣請勿攜帶任何肉類製品（含火腿腸、肉乾、部分含肉調理包泡麵等），避免受罰。'
+              '入境台灣請留意切勿攜帶任何肉類製品（含火腿腸、肉乾或含肉塊泡麵調理包）。'
             ]
           }
         ]
@@ -2085,89 +1895,18 @@
     ];
 
     /* ============================================================
-       2. 預設待辦清單（存入 localStorage）
+       2. 狀態與匯率設定
     ============================================================ */
-    const DEFAULT_CHECKLIST = [
-      // 行前準備與票券
-      { id: 'c1', group: '行前準備與證件票券', text: '確認 5 人護照效期皆超過 6 個月', done: false },
-      { id: 'c2', group: '行前準備與證件票券', text: '核對大韓航空 KE2032 / KE2031 機票與 23kg 行李規定', done: false },
-      { id: 'c3', group: '行前準備與證件票券', text: '確認來回機場 9 人座以上包車預約（1/22 接機 & 1/28 10:00 送機）', done: false },
-      { id: 'c4', group: '行前準備與證件票券', text: '向房東 Crystal 取得龍山民宿自助入住密碼並截圖離線保存', done: false },
-      { id: 'c5', group: '行前準備與證件票券', text: '與阿母確認 Day 4 滑雪一日團雪場名稱與確切集合時間', done: false },
-      { id: 'c6', group: '行前準備與證件票券', text: '下載 Day 6 KKday 華川山鱒魚慶典（套餐 A）憑證', done: false },
-      { id: 'c7', group: '行前準備與證件票券', text: '購買／開通韓國 eSIM 或實體網卡', done: false },
-      { id: 'c8', group: '行前準備與證件票券', text: '手機下載 Naver Map、Kakao T（叫計程車）、Papago 翻譯', done: false },
-      // 極寒保暖與特殊裝備
-      { id: 'c9', group: '極寒保暖與裝備', text: '準備防風長羽絨衣、發熱衣褲、圍巾與毛帽', done: false },
-      { id: 'c10', group: '極寒保暖與裝備', text: '必備：足底暖暖包＋貼式暖暖包（Day 6 華川冰釣極寒救星）', done: false },
-      { id: 'c11', group: '極寒保暖與裝備', text: '準備防水手套與厚長襪（滑雪 & 溜冰場規定佩戴）', done: false },
-      { id: 'c12', group: '極寒保暖與裝備', text: '攜帶防滑靴、保濕乳液、護唇膏與行動電源（務必隨身手提）', done: false },
-      { id: 'c13', group: '極寒保暖與裝備', text: '準備輕便袋裝 Day 5 汗蒸幕換洗衣物與保養品', done: false },
-      // 當地執行重點
-      { id: 'c14', group: '當地必做與退稅提醒', text: 'Day 1 仁川 T2 超商買 T-money 並現金儲值 ₩20,000–25,000／人', done: false },
-      { id: 'c15', group: '當地必做與退稅提醒', text: 'Day 1 入住民宿確認地暖正常運作', done: false },
-      { id: 'c16', group: '當地必做與退稅提醒', text: 'Day 3 明洞換錢並實地探勘「明洞站 2 號出口」集合點', done: false },
-      { id: 'c17', group: '當地必做與退稅提醒', text: 'Day 5 18:00 前於廣藏市場買棉被並請店家現場真空壓縮', done: false },
-      { id: 'c18', group: '當地必做與退稅提醒', text: 'Day 6 樂天超市結帳出示護照辦理現場即時退稅', done: false },
-      { id: 'c19', group: '當地必做與退稅提醒', text: 'Day 6 晚間秤重確認每件託運行李 ≤ 23kg，Day 7 10:00 準時上車', done: false }
-    ];
+    const STORAGE_RATE_KEY = 'seoul2027_exchange_rate_v2';
+    const DEFAULT_RATE = 43;
+    const QUICK_KRW_AMOUNTS = [1000, 3000, 5000, 10000, 30000, 50000, 100000, 200000];
 
-    /* ============================================================
-       3. 預設預估花費（單人韓元 KRW，可編輯並即時換算 TWD）
-    ============================================================ */
-    const DEFAULT_BUDGET = [
-      { id: 'b1', cat: 'transport', name: '來回機場 9 人座包車（5 人分攤）', note: 'Day 1 接機 + Day 7 送機', krw: 60000 },
-      { id: 'b2', cat: 'transport', name: 'T-money 儲值（地鐵＋龍山 02 公車）', note: '7 天市區大眾運輸交通', krw: 25000 },
-      { id: 'b3', cat: 'transport', name: '市區大型計程車分攤', note: 'Day 3 晚／Day 4 早／Day 6 早晚', krw: 20000 },
-      { id: 'b4', cat: 'exp', name: 'Day 4 韓國滑雪一日團', note: '平日團含交通、裝備與基礎教學估算', krw: 110000 },
-      { id: 'b5', cat: 'exp', name: 'Day 6 華川山鱒魚冰釣慶典（套餐 A）', note: 'KKday 一日遊已預訂估算', krw: 75000 },
-      { id: 'b6', cat: 'exp', name: 'Day 5 高陽 AQUAFIELD 汗蒸幕入場', note: '6 小時門票估算', krw: 26000 },
-      { id: 'b7', cat: 'exp', name: '景點門票／韓服／溜冰場（選配）', note: '景福宮 ₩3,000 或租韓服、首爾廣場 ₩1,000', krw: 20000 },
-      { id: 'b8', cat: 'food', name: '7 天正餐美食（每人預估）', note: '三清洞、陳玉華一隻雞、烤肉、鍋物、小吃等', krw: 165000 },
-      { id: 'b9', cat: 'food', name: '咖啡廳・茶屋・汗蒸幕甜米露・超商', note: '仁寺洞、聖水洞咖啡廳與早宵夜', krw: 55000 },
-      { id: 'b10', cat: 'shop', name: '廣藏市場韓國棉被', note: '依挑選款式約 ₩50,000–70,000／件', krw: 60000 },
-      { id: 'b11', cat: 'shop', name: '樂天超市・Olive Young・大創・香氛預留', note: '伴手禮與個人逛街預算，可自由調整', krw: 150000 },
-      { id: 'b12', cat: 'other', name: '【選填】機票與 6 晚住宿費（若要合併計算）', note: '預設 0，若想算整趟總價可直接填入韓元等值', krw: 0 }
-    ];
-
-    /* ============================================================
-       4. 狀態與儲存管理
-    ============================================================ */
-    const STORAGE_KEYS = {
-      checklist: 'seoul2027_checklist_v1',
-      budget: 'seoul2027_budget_v1',
-      rate: 'seoul2027_rate_v1'
-    };
-
-    let activeNav = 'day1'; // 'day1'..'day7', 'all', 'checklist', 'budget'
+    let activeNav = 'day1';
     let allDetailsOpen = false;
-    let budgetMultiplier = 1; // 1 = 每人, 5 = 全團 5 人
-    let exchangeRate = parseFloat(localStorage.getItem(STORAGE_KEYS.rate)) || 43;
-
-    let checklistState = loadStorage(STORAGE_KEYS.checklist, DEFAULT_CHECKLIST);
-    let budgetState = loadStorage(STORAGE_KEYS.budget, DEFAULT_BUDGET);
-
-    function loadStorage(key, fallback) {
-      try {
-        const raw = localStorage.getItem(key);
-        if (!raw) return JSON.parse(JSON.stringify(fallback));
-        const parsed = JSON.parse(raw);
-        return Array.isArray(parsed) ? parsed : JSON.parse(JSON.stringify(fallback));
-      } catch (e) {
-        return JSON.parse(JSON.stringify(fallback));
-      }
-    }
-
-    function saveStorage(key, data) {
-      try {
-        localStorage.setItem(key, JSON.stringify(data));
-      } catch (e) {
-        // 無痕模式或儲存空間受限時靜默忽略
-      }
-    }
+    let exchangeRate = parseFloat(localStorage.getItem(STORAGE_RATE_KEY)) || DEFAULT_RATE;
 
     /* ============================================================
-       5. 實用工具函式（剪貼簿、Toast、地圖連結）
+       3. 共用工具（剪貼簿、Toast、地圖網址）
     ============================================================ */
     let toastTimer = null;
     function showToast(message) {
@@ -2181,10 +1920,10 @@
     }
 
     function copyText(text, successMsg) {
-      const msg = successMsg || '已複製到剪貼簿！';
+      const msg = successMsg || '已複製到剪貼簿';
       if (navigator.clipboard && window.isSecureContext) {
         navigator.clipboard.writeText(text).then(() => {
-          showToast('✅ ' + msg);
+          showToast(msg);
         }).catch(() => fallbackCopy(text, msg));
       } else {
         fallbackCopy(text, msg);
@@ -2201,9 +1940,9 @@
       ta.select();
       try {
         document.execCommand('copy');
-        showToast('✅ ' + msg);
+        showToast(msg);
       } catch (e) {
-        showToast('⚠️ 無法自動複製，請長按手動複製');
+        showToast('無法自動複製，請手動長按複製');
       }
       document.body.removeChild(ta);
     }
@@ -2229,7 +1968,7 @@
     }
 
     /* ============================================================
-       6. 渲染導覽列（手機吸頂 + 電腦側邊）
+       4. 渲染導覽列（手機吸頂 + 電腦側邊）
     ============================================================ */
     function renderNavigation() {
       const mobileWrap = document.getElementById('mobileNavContainer');
@@ -2255,14 +1994,14 @@
       });
 
       mobileHtml += `
-        <button type="button" class="nav-pill tool-pill" data-nav="all">📅 全部 7 天</button>
-        <button type="button" class="nav-pill tool-pill" data-nav="checklist">✅ 待辦</button>
-        <button type="button" class="nav-pill tool-pill" data-nav="budget">💰 花費</button>
+        <button type="button" class="nav-pill tool-pill" data-nav="all">全部 7 天</button>
+        <button type="button" class="nav-pill tool-pill" data-nav="reminders">提醒事項</button>
+        <button type="button" class="nav-pill tool-pill" data-nav="exchange">匯率試算</button>
       `;
 
       desktopHtml += `
         <button type="button" class="side-btn" data-nav="all" style="margin-top:4px; border-top:1px solid var(--border); padding-top:10px;">
-          <span>📅 展開全部 7 天行程</span>
+          <span>展開全部 7 天</span>
         </button>
       `;
 
@@ -2279,7 +2018,6 @@
     function setActiveView(target) {
       activeNav = target;
 
-      // 更新導覽按鈕高亮
       document.querySelectorAll('[data-nav]').forEach(btn => {
         const isMatch = btn.getAttribute('data-nav') === target;
         btn.classList.toggle('active', isMatch);
@@ -2288,19 +2026,18 @@
         }
       });
 
-      // 切換主面板
       const pItin = document.getElementById('panel-itinerary');
-      const pCheck = document.getElementById('panel-checklist');
-      const pBudget = document.getElementById('panel-budget');
+      const pRem = document.getElementById('panel-reminders');
+      const pEx = document.getElementById('panel-exchange');
 
       pItin.classList.remove('active');
-      pCheck.classList.remove('active');
-      pBudget.classList.remove('active');
+      pRem.classList.remove('active');
+      pEx.classList.remove('active');
 
-      if (target === 'checklist') {
-        pCheck.classList.add('active');
-      } else if (target === 'budget') {
-        pBudget.classList.add('active');
+      if (target === 'reminders') {
+        pRem.classList.add('active');
+      } else if (target === 'exchange') {
+        pEx.classList.add('active');
       } else {
         pItin.classList.add('active');
         document.querySelectorAll('.day-section').forEach(sec => {
@@ -2312,7 +2049,6 @@
         });
       }
 
-      // 手機版切換天數後捲動至主內容頂部附近，閱讀更流暢
       if (window.innerWidth < 768) {
         const mainTop = document.querySelector('.main-content').offsetTop - 68;
         if (window.scrollY > mainTop + 80) {
@@ -2322,15 +2058,14 @@
     }
 
     /* ============================================================
-       7. 渲染每日視覺化時間軸
+       5. 渲染視覺化時間軸（獨立時間欄位）
     ============================================================ */
     function renderItinerary() {
       const container = document.getElementById('daysContainer');
       let html = '';
 
       DAYS_DATA.forEach((day, dayIdx) => {
-        const dayTwd = Math.round(day.dayBudgetKrw / exchangeRate);
-        let cardsHtml = '';
+        let rowsHtml = '';
 
         day.items.forEach((item, idx) => {
           const detailId = `detail-${day.id}-${idx}`;
@@ -2338,17 +2073,17 @@
 
           let actionBtns = '';
           if (item.naverQuery) {
-            actionBtns += `<a class="btn btn-naver" target="_blank" rel="noopener noreferrer" href="${naverMapUrl(item.naverQuery)}">🗺️ Naver Map</a>`;
+            actionBtns += `<a class="btn btn-naver" target="_blank" rel="noopener noreferrer" href="${naverMapUrl(item.naverQuery)}">Naver Map</a>`;
           }
           if (item.googleQuery) {
             actionBtns += `<a class="btn btn-google" target="_blank" rel="noopener noreferrer" href="${googleMapUrl(item.googleQuery)}">Google Maps</a>`;
           }
           if (item.copyAddr) {
             const safeAddr = item.copyAddr.replace(/'/g, "\\'");
-            actionBtns += `<button type="button" class="btn btn-copy" onclick="copyText('${safeAddr}', '已複製韓文地址！')">📋 複製地址</button>`;
+            actionBtns += `<button type="button" class="btn btn-copy" onclick="copyText('${safeAddr}', '已複製韓文地址')">複製地址</button>`;
           }
           if (hasDetails) {
-            actionBtns += `<button type="button" class="btn btn-detail" data-detail-toggle="${detailId}" aria-expanded="false">▾ 備註與細節</button>`;
+            actionBtns += `<button type="button" class="btn btn-detail" data-detail-toggle="${detailId}" aria-expanded="false">展開細節</button>`;
           }
 
           let detailHtml = '';
@@ -2356,42 +2091,43 @@
             detailHtml = `
               <div class="detail-box" id="${detailId}">
                 <ul>
-                  ${item.details.map(d => `<li>${d}</li>`).join('')}
+                  ${item.details.map(d => `<li>${escapeHtml(d)}</li>`).join('')}
                 </ul>
               </div>
             `;
           }
 
-          cardsHtml += `
-            <article class="timeline-card">
-              <span class="timeline-dot cat-${item.category}" aria-hidden="true"></span>
-              <div class="card-meta-top">
-                <span class="time-badge">🕒 ${escapeHtml(item.time)}</span>
-                <span class="cat-badge cat-${item.category}">${escapeHtml(item.catLabel)}</span>
-                <span class="duration-pill">・${escapeHtml(item.stay)}</span>
+          rowsHtml += `
+            <div class="timeline-row">
+              <div class="time-col">
+                <span class="time-label">${escapeHtml(item.time)}</span>
+                <span class="mobile-cat">${escapeHtml(item.catLabel)}</span>
               </div>
-              <h3 class="card-title">${item.title}</h3>
-              <p class="card-desc">${item.desc}</p>
-              ${item.costNote ? `<div class="card-cost-inline">💰 ${escapeHtml(item.costNote)}</div>` : ''}
-              ${actionBtns ? `<div class="btn-row">${actionBtns}</div>` : ''}
-              ${detailHtml}
-            </article>
+              <div class="timeline-axis" aria-hidden="true">
+                <span class="axis-dot"></span>
+              </div>
+              <article class="timeline-card">
+                <div class="card-head">
+                  <h3 class="card-title">${escapeHtml(item.title)}</h3>
+                  <span class="desktop-cat cat-${item.category}">${escapeHtml(item.catLabel)}</span>
+                </div>
+                <div class="card-meta-sub">${escapeHtml(item.stay)}</div>
+                <p class="card-desc">${escapeHtml(item.desc)}</p>
+                ${actionBtns ? `<div class="btn-row">${actionBtns}</div>` : ''}
+                ${detailHtml}
+              </article>
+            </div>
           `;
         });
 
         html += `
           <section class="day-section ${dayIdx === 0 ? 'active' : ''}" id="sec-${day.id}">
             <div class="day-banner">
-              <div class="day-banner-left">
-                <span class="day-kicker">${escapeHtml(day.fullDate)}</span>
-                <h2>${escapeHtml(day.title)}</h2>
-              </div>
-              <span class="day-cost-pill" data-day-krw="${day.dayBudgetKrw}">
-                💰 本日預估約 ₩${formatNum(day.dayBudgetKrw)}（≈ NT$${formatNum(dayTwd)}／人）
-              </span>
+              <span class="day-kicker">${escapeHtml(day.fullDate)}</span>
+              <h2>${escapeHtml(day.title)}</h2>
             </div>
             <div class="timeline">
-              ${cardsHtml}
+              ${rowsHtml}
             </div>
           </section>
         `;
@@ -2399,172 +2135,102 @@
 
       container.innerHTML = html;
 
-      // 綁定單項細節展開／收合
       container.querySelectorAll('[data-detail-toggle]').forEach(btn => {
         btn.addEventListener('click', () => {
           const targetId = btn.getAttribute('data-detail-toggle');
           const box = document.getElementById(targetId);
           const isOpen = box.classList.toggle('open');
           btn.setAttribute('aria-expanded', String(isOpen));
-          btn.textContent = isOpen ? '▴ 收合細節' : '▾ 備註與細節';
+          btn.textContent = isOpen ? '收合細節' : '展開細節';
         });
       });
     }
 
-    function updateDayCostPills() {
-      document.querySelectorAll('[data-day-krw]').forEach(pill => {
-        const krw = parseFloat(pill.getAttribute('data-day-krw')) || 0;
+    /* ============================================================
+       6. 匯率試算功能（雙向換算 + 常用面額速查）
+    ============================================================ */
+    function renderQuickRates() {
+      const grid = document.getElementById('quickRateGrid');
+      grid.innerHTML = QUICK_KRW_AMOUNTS.map(krw => {
         const twd = Math.round(krw / exchangeRate);
-        pill.textContent = `💰 本日預估約 ₩${formatNum(krw)}（≈ NT$${formatNum(twd)}／人）`;
-      });
-    }
-
-    /* ============================================================
-       8. 渲染待辦清單（支援打勾、新增、刪除、離線儲存）
-    ============================================================ */
-    function renderChecklist() {
-      const container = document.getElementById('checklistGroups');
-      const groups = {};
-
-      checklistState.forEach(item => {
-        const g = item.group || '自訂待辦項目';
-        if (!groups[g]) groups[g] = [];
-        groups[g].push(item);
-      });
-
-      let html = '';
-      Object.keys(groups).forEach(groupName => {
-        html += `<div class="check-group-title">${escapeHtml(groupName)}</div>`;
-        html += `<ul class="check-list">`;
-        groups[groupName].forEach(item => {
-          html += `
-            <li class="check-item ${item.done ? 'done' : ''}">
-              <label class="check-label">
-                <input type="checkbox" ${item.done ? 'checked' : ''} data-check-id="${escapeHtml(item.id)}" />
-                <span class="check-text">${escapeHtml(item.text)}</span>
-              </label>
-              <button type="button" class="btn-del-item" title="刪除此項" aria-label="刪除此項" data-del-id="${escapeHtml(item.id)}">✕</button>
-            </li>
-          `;
-        });
-        html += `</ul>`;
-      });
-
-      container.innerHTML = html;
-
-      // 綁定打勾事件
-      container.querySelectorAll('[data-check-id]').forEach(cb => {
-        cb.addEventListener('change', () => {
-          const id = cb.getAttribute('data-check-id');
-          const found = checklistState.find(i => i.id === id);
-          if (found) {
-            found.done = cb.checked;
-            saveStorage(STORAGE_KEYS.checklist, checklistState);
-            renderChecklist();
-          }
-        });
-      });
-
-      // 綁定刪除事件
-      container.querySelectorAll('[data-del-id]').forEach(btn => {
-        btn.addEventListener('click', () => {
-          const id = btn.getAttribute('data-del-id');
-          checklistState = checklistState.filter(i => i.id !== id);
-          saveStorage(STORAGE_KEYS.checklist, checklistState);
-          renderChecklist();
-          showToast('🗑️ 已移除該待辦項目');
-        });
-      });
-
-      // 更新進度條與側邊徽章
-      const total = checklistState.length;
-      const doneCount = checklistState.filter(i => i.done).length;
-      const pct = total === 0 ? 0 : Math.round((doneCount / total) * 100);
-
-      document.getElementById('checkProgressText').textContent = `${doneCount} / ${total} (${pct}%)`;
-      document.getElementById('checkProgressBar').style.width = pct + '%';
-      document.getElementById('sideCheckProgress').textContent = `${doneCount}/${total}`;
-    }
-
-    /* ============================================================
-       9. 渲染預估花費與匯率換算
-    ============================================================ */
-    function renderBudget() {
-      const tbody = document.getElementById('budgetTableBody');
-      const mult = budgetMultiplier;
-      const personText = mult === 1 ? '每人' : '5人合計';
-
-      document.getElementById('colTwdHeader').textContent = `約台幣 (${personText})`;
-      document.getElementById('budgetTotalLabel').textContent = `當地預估總花費（${personText}）`;
-
-      let totalKrw = 0;
-      let transportKrw = 0;
-      let expKrw = 0;
-      let foodShopKrw = 0;
-
-      let rowsHtml = '';
-      budgetState.forEach(item => {
-        const val = Number(item.krw) || 0;
-        totalKrw += val;
-        if (item.cat === 'transport') transportKrw += val;
-        if (item.cat === 'exp') expKrw += val;
-        if (item.cat === 'food' || item.cat === 'shop') foodShopKrw += val;
-
-        const displayTwd = Math.round((val * mult) / exchangeRate);
-
-        rowsHtml += `
-          <tr>
-            <td>
-              <strong>${escapeHtml(item.name)}</strong>
-              <span class="budget-note">${escapeHtml(item.note)}</span>
-            </td>
-            <td style="text-align:right; white-space:nowrap;">
-              <input type="number" class="budget-num-input" data-budget-id="${escapeHtml(item.id)}" value="${val}" min="0" step="1000" aria-label="${escapeHtml(item.name)} 韓元金額" />
-            </td>
-            <td style="text-align:right; font-weight:700; color:var(--primary-dark); white-space:nowrap;">
-              NT$ ${formatNum(displayTwd)}
-            </td>
-          </tr>
+        return `
+          <button type="button" class="quick-rate-btn" data-quick-krw="${krw}">
+            <span class="qr-krw">KRW ${formatNum(krw)}</span>
+            <span class="qr-twd">約 TWD ${formatNum(twd)}</span>
+          </button>
         `;
-      });
+      }).join('');
 
-      tbody.innerHTML = rowsHtml;
-
-      // 更新總計卡片
-      const totalTwd = Math.round((totalKrw * mult) / exchangeRate);
-      document.getElementById('budgetTotalTwd').textContent = `NT$ ${formatNum(totalTwd)}`;
-      document.getElementById('budgetTotalKrw').textContent = `約 ₩ ${formatNum(totalKrw * mult)}`;
-
-      document.getElementById('budgetTransportTwd').textContent = `NT$ ${formatNum((transportKrw * mult) / exchangeRate)}`;
-      document.getElementById('budgetTransportKrw').textContent = `約 ₩ ${formatNum(transportKrw * mult)}`;
-
-      document.getElementById('budgetExpTwd').textContent = `NT$ ${formatNum((expKrw * mult) / exchangeRate)}`;
-      document.getElementById('budgetExpKrw').textContent = `約 ₩ ${formatNum(expKrw * mult)}`;
-
-      document.getElementById('budgetFoodShopTwd').textContent = `NT$ ${formatNum((foodShopKrw * mult) / exchangeRate)}`;
-      document.getElementById('budgetFoodShopKrw').textContent = `約 ₩ ${formatNum(foodShopKrw * mult)}`;
-
-      document.getElementById('sideBudgetBadge').textContent = `NT$${formatNum(Math.round(totalKrw / exchangeRate))}`;
-
-      // 綁定金額即時修改
-      tbody.querySelectorAll('[data-budget-id]').forEach(input => {
-        input.addEventListener('change', () => {
-          const id = input.getAttribute('data-budget-id');
-          const found = budgetState.find(b => b.id === id);
-          if (found) {
-            found.krw = Math.max(0, parseInt(input.value, 10) || 0);
-            saveStorage(STORAGE_KEYS.budget, budgetState);
-            renderBudget();
-          }
+      grid.querySelectorAll('[data-quick-krw]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const krw = parseFloat(btn.getAttribute('data-quick-krw'));
+          document.getElementById('inputKrw').value = krw;
+          document.getElementById('inputTwd').value = Math.round(krw / exchangeRate);
         });
       });
     }
 
+    function initExchangeTool() {
+      const rateInput = document.getElementById('exchangeRateInput');
+      const krwInput = document.getElementById('inputKrw');
+      const twdInput = document.getElementById('inputTwd');
+      const resetBtn = document.getElementById('btnResetRate');
+
+      rateInput.value = exchangeRate;
+      renderQuickRates();
+
+      krwInput.addEventListener('input', () => {
+        const krw = parseFloat(krwInput.value);
+        if (!isNaN(krw) && krw >= 0) {
+          twdInput.value = Math.round(krw / exchangeRate);
+        } else {
+          twdInput.value = '';
+        }
+      });
+
+      twdInput.addEventListener('input', () => {
+        const twd = parseFloat(twdInput.value);
+        if (!isNaN(twd) && twd >= 0) {
+          krwInput.value = Math.round(twd * exchangeRate);
+        } else {
+          krwInput.value = '';
+        }
+      });
+
+      rateInput.addEventListener('input', () => {
+        const val = parseFloat(rateInput.value);
+        if (val && val > 0) {
+          exchangeRate = val;
+          try {
+            localStorage.setItem(STORAGE_RATE_KEY, String(exchangeRate));
+          } catch (e) {}
+          renderQuickRates();
+          const krw = parseFloat(krwInput.value);
+          if (!isNaN(krw) && krw >= 0) {
+            twdInput.value = Math.round(krw / exchangeRate);
+          }
+        }
+      });
+
+      resetBtn.addEventListener('click', () => {
+        exchangeRate = DEFAULT_RATE;
+        rateInput.value = DEFAULT_RATE;
+        try {
+          localStorage.setItem(STORAGE_RATE_KEY, String(DEFAULT_RATE));
+        } catch (e) {}
+        renderQuickRates();
+        const krw = parseFloat(krwInput.value);
+        if (!isNaN(krw) && krw >= 0) {
+          twdInput.value = Math.round(krw / exchangeRate);
+        }
+        showToast('已恢復預設匯率');
+      });
+    }
+
     /* ============================================================
-       10. 全域事件初始化
+       7. 初始化
     ============================================================ */
     function init() {
-      // 行前總覽收合按鈕
       const overviewBtn = document.getElementById('overviewToggle');
       const overviewBody = document.getElementById('overviewBody');
       overviewBtn.addEventListener('click', () => {
@@ -2572,7 +2238,6 @@
         overviewBtn.setAttribute('aria-expanded', String(!isCollapsed));
       });
 
-      // 展開／收合全部細節按鈕
       const btnAllDetails = document.getElementById('btnToggleAllDetails');
       btnAllDetails.addEventListener('click', () => {
         allDetailsOpen = !allDetailsOpen;
@@ -2581,78 +2246,15 @@
         });
         document.querySelectorAll('[data-detail-toggle]').forEach(btn => {
           btn.setAttribute('aria-expanded', String(allDetailsOpen));
-          btn.textContent = allDetailsOpen ? '▴ 收合細節' : '▾ 備註與細節';
+          btn.textContent = allDetailsOpen ? '收合細節' : '展開細節';
         });
-        btnAllDetails.textContent = allDetailsOpen ? '📁 收合全部細節' : '📂 展開全部細節';
-        showToast(allDetailsOpen ? '已展開所有備註細節' : '已收合所有備註細節');
+        btnAllDetails.textContent = allDetailsOpen ? '收合全部細節' : '展開全部細節';
+        showToast(allDetailsOpen ? '已展開全部細節' : '已收合全部細節');
       });
 
-      // 新增待辦事項
-      document.getElementById('addCheckForm').addEventListener('submit', e => {
-        e.preventDefault();
-        const input = document.getElementById('newCheckInput');
-        const text = input.value.trim();
-        if (!text) return;
-        checklistState.unshift({
-          id: 'custom_' + Date.now(),
-          group: '自訂待辦項目',
-          text,
-          done: false
-        });
-        saveStorage(STORAGE_KEYS.checklist, checklistState);
-        input.value = '';
-        renderChecklist();
-        showToast('✅ 已新增待辦項目');
-      });
-
-      // 重置待辦
-      document.getElementById('btnResetChecklist').addEventListener('click', () => {
-        if (confirm('確定要將待辦清單恢復為預設內容嗎？')) {
-          checklistState = JSON.parse(JSON.stringify(DEFAULT_CHECKLIST));
-          saveStorage(STORAGE_KEYS.checklist, checklistState);
-          renderChecklist();
-          showToast('↺ 已重置預設待辦清單');
-        }
-      });
-
-      // 匯率調整
-      const rateInput = document.getElementById('exchangeRateInput');
-      rateInput.value = exchangeRate;
-      rateInput.addEventListener('input', () => {
-        const val = parseFloat(rateInput.value);
-        if (val && val > 0) {
-          exchangeRate = val;
-          saveStorage(STORAGE_KEYS.rate, exchangeRate);
-          renderBudget();
-          updateDayCostPills();
-        }
-      });
-
-      // 1人 / 5人 切換
-      document.querySelectorAll('.mode-btn').forEach(btn => {
-        btn.addEventListener('click', () => {
-          budgetMultiplier = parseInt(btn.getAttribute('data-mode'), 10) || 1;
-          document.querySelectorAll('.mode-btn').forEach(b => b.classList.remove('active'));
-          btn.classList.add('active');
-          renderBudget();
-        });
-      });
-
-      // 重置預算
-      document.getElementById('btnResetBudget').addEventListener('click', () => {
-        if (confirm('確定要恢復預設預估金額嗎？')) {
-          budgetState = JSON.parse(JSON.stringify(DEFAULT_BUDGET));
-          saveStorage(STORAGE_KEYS.budget, budgetState);
-          renderBudget();
-          showToast('↺ 已恢復預設預估金額');
-        }
-      });
-
-      // 初始渲染
       renderNavigation();
       renderItinerary();
-      renderChecklist();
-      renderBudget();
+      initExchangeTool();
       setActiveView('day1');
     }
 
