@@ -2807,6 +2807,309 @@
       }
     }
 
+    /* 花費統整面板 */
+    .expense-summary-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .expense-stat-box {
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 13px 15px;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .expense-stat-box.is-primary {
+      background: var(--primary-soft);
+      border-color: #C5D7E9;
+    }
+
+    .expense-stat-label {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text-muted);
+    }
+
+    .expense-stat-val {
+      font-size: 21px;
+      font-weight: 800;
+      color: var(--primary-dark);
+      font-variant-numeric: tabular-nums;
+      line-height: 1.25;
+    }
+
+    .expense-stat-sub {
+      font-size: 12px;
+      color: var(--text-secondary);
+    }
+
+    .expense-form-card {
+      background: #F9FAFB;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 15px;
+      margin-bottom: 16px;
+    }
+
+    .expense-form-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .expense-form-head h3 {
+      margin: 0;
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--primary-dark);
+    }
+
+    .expense-form-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    .expense-field {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .expense-field label {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--text-secondary);
+    }
+
+    .expense-input,
+    .expense-select {
+      width: 100%;
+      min-height: 44px;
+      padding: 0 12px;
+      border: 1px solid #C2CFDC;
+      border-radius: var(--radius-sm);
+      font-size: 15px;
+      color: var(--text-main);
+      background: #FFFFFF;
+      font-family: inherit;
+    }
+
+    .expense-input:focus,
+    .expense-select:focus {
+      outline: 2px solid var(--primary);
+      border-color: var(--primary);
+    }
+
+    .expense-amount-row {
+      display: grid;
+      grid-template-columns: 1fr 112px;
+      gap: 8px;
+    }
+
+    .member-quick-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 4px;
+    }
+
+    .member-quick-chip {
+      min-height: 28px;
+      padding: 2px 10px;
+      border-radius: 999px;
+      background: #FFFFFF;
+      border: 1px solid #C2CFDC;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--primary-dark);
+    }
+
+    .member-quick-chip:hover {
+      background: var(--primary-soft);
+      border-color: var(--primary);
+    }
+
+    .expense-member-totals {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .member-total-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: var(--radius-sm);
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text-main);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .member-total-pill strong {
+      color: var(--primary-dark);
+    }
+
+    .expense-filter-bar {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .expense-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .expense-item-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--primary);
+      border-radius: var(--radius-sm);
+      padding: 12px 14px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .expense-item-main {
+      min-width: 0;
+      flex: 1 1 210px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .expense-item-title {
+      font-size: var(--fs-base);
+      font-weight: 800;
+      color: var(--text-main);
+      line-height: 1.3;
+    }
+
+    .expense-item-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .expense-item-right {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+
+    .expense-item-price {
+      text-align: right;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .expense-price-main {
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--primary-dark);
+      line-height: 1.25;
+    }
+
+    .expense-price-sub {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .expense-item-actions {
+      display: flex;
+      gap: 6px;
+    }
+
+    .exp-mini-btn {
+      min-height: 32px;
+      padding: 0 10px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: #FFFFFF;
+      color: var(--text-secondary);
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .exp-mini-btn:hover {
+      background: var(--bg-subtle);
+      color: var(--primary-dark);
+    }
+
+    .exp-mini-btn.is-danger {
+      color: var(--danger);
+      border-color: #FECDCA;
+      background: var(--danger-soft);
+    }
+
+    .exp-mini-btn.is-danger:hover {
+      background: #FEE4E2;
+    }
+
+    .expense-sync-box {
+      display: none;
+      margin-bottom: 14px;
+      padding: 12px 14px;
+      background: #F8FAFC;
+      border: 1px solid #C5D7E9;
+      border-radius: var(--radius-sm);
+    }
+
+    .expense-sync-box.open {
+      display: block;
+    }
+
+    .expense-sync-textarea {
+      width: 100%;
+      min-height: 76px;
+      padding: 8px 10px;
+      border: 1px solid #C2CFDC;
+      border-radius: var(--radius-sm);
+      font-family: monospace;
+      font-size: 12px;
+      color: var(--text-main);
+      background: #FFFFFF;
+      resize: vertical;
+      margin: 8px 0;
+    }
+
+    @media (min-width: 640px) {
+      .expense-summary-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .expense-form-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .expense-field.span-2 {
+        grid-column: span 2;
+      }
+    }
+
     /* 列印 / 另存 PDF 樣式 */
     @media print {
       @page {
@@ -2864,7 +3167,8 @@
 
       #panel-directory,
       #panel-quick,
-      #panel-exchange {
+      #panel-exchange,
+      #panel-expenses {
         display: none !important;
       }
 
@@ -2918,6 +3222,7 @@
           <button type="button" class="mode-tab" data-mode="restaurants">餐廳美食</button>
           <button type="button" class="mode-tab" data-mode="flex">彈性備案</button>
           <button type="button" class="mode-tab" data-mode="reminders">提醒事項</button>
+          <button type="button" class="mode-tab" data-mode="expenses">花費統整</button>
           <button type="button" class="mode-tab" data-mode="exchange">匯率試算</button>
         </nav>
 
@@ -2951,6 +3256,7 @@
         <div class="side-nav-list">
           <button type="button" class="side-btn" id="btnSidebarToday"><span>跳至今日行程</span></button>
           <button type="button" class="side-btn" id="btnSidebarQuick"><span>今日行程快速導覽</span></button>
+          <button type="button" class="side-btn" id="btnSidebarExpenses"><span>花費統整與成員記帳</span></button>
           <button type="button" class="side-btn" id="btnSidebarExchange"><span>快速匯率試算（KRW ⇄ TWD）</span></button>
           <button type="button" class="side-btn" id="btnSidebarLocalCard"><span>給當地人看的大字卡</span></button>
           <a class="side-btn" target="_blank" rel="noopener noreferrer" href="https://map.naver.com/p/search/%ED%99%94%EC%9E%A5%EC%8B%A4"><span>找附近廁所（Naver Map）</span></a>
@@ -3147,6 +3453,88 @@
 
           <h3 class="quick-table-title">常用韓元金額速查（點擊自動帶入）</h3>
           <div class="quick-rate-grid" id="quickRateGrid"></div>
+        </div>
+      </section>
+
+
+      <!-- 面板 6：花費統整 -->
+      <section id="panel-expenses" class="view-panel" aria-label="花費統整">
+        <div class="panel-card">
+          <div class="panel-title-row">
+            <h2>花費統整（成員共用記帳）</h2>
+            <div style="display:flex; flex-wrap:wrap; gap:6px;">
+              <button type="button" class="btn-tool" id="btnCopyExpenses">複製明細（貼 LINE）</button>
+              <button type="button" class="btn-tool" id="btnToggleExpenseSync">匯出／合併紀錄</button>
+              <button type="button" class="btn-tool" id="btnResetExpenses">恢復範例</button>
+            </div>
+          </div>
+
+          <div class="expense-sync-box" id="expenseSyncBox">
+            <div style="font-size:13px; font-weight:700; color:var(--primary-dark);">跨手機合併花費紀錄</div>
+            <div style="font-size:12px; color:var(--text-secondary); margin-top:2px;">各成員在自己手機記帳後，可點「複製紀錄代碼」傳到群組，再貼到下方欄位點「合併匯入」（會自動保留雙方項目不重複）。</div>
+            <textarea id="expenseSyncInput" class="expense-sync-textarea" placeholder="在此貼上成員分享的花費紀錄代碼（JSON 格式）..."></textarea>
+            <div style="display:flex; flex-wrap:wrap; gap:8px;">
+              <button type="button" class="btn btn-copy" id="btnExportExpenseCode" style="min-height:36px; font-size:13px;">複製我的紀錄代碼</button>
+              <button type="button" class="btn btn-primary" id="btnImportExpenseCode" style="min-height:36px; font-size:13px;">合併匯入紀錄</button>
+            </div>
+          </div>
+
+          <div class="expense-summary-grid" id="expenseSummaryGrid"></div>
+
+          <form class="expense-form-card" id="expenseForm" novalidate>
+            <div class="expense-form-head">
+              <h3 id="expenseFormTitle">新增花費項目</h3>
+              <button type="button" class="quick-clear-btn" id="btnCancelExpenseEdit" style="display:none;">取消編輯</button>
+            </div>
+            <div class="expense-form-grid">
+              <div class="expense-field span-2">
+                <label for="expName">項目名稱 *</label>
+                <input type="text" id="expName" class="expense-input" placeholder="例如：護目鏡 + 安全帽租借、土俗村蔘雞湯" required />
+              </div>
+              <div class="expense-field">
+                <label for="expAmount">金額與幣別 *</label>
+                <div class="expense-amount-row">
+                  <input type="number" id="expAmount" class="expense-input" placeholder="例如：20000" min="0" step="any" inputmode="decimal" required />
+                  <select id="expCurrency" class="expense-select" aria-label="幣別">
+                    <option value="KRW" selected>韓元 KRW</option>
+                    <option value="TWD">台幣 TWD</option>
+                  </select>
+                </div>
+              </div>
+              <div class="expense-field">
+                <label for="expCategory">分類</label>
+                <select id="expCategory" class="expense-select">
+                  <option value="體驗／租借">體驗／租借</option>
+                  <option value="餐飲美食">餐飲美食</option>
+                  <option value="交通">交通</option>
+                  <option value="購物採買">購物採買</option>
+                  <option value="住宿">住宿</option>
+                  <option value="其他">其他</option>
+                </select>
+              </div>
+              <div class="expense-field">
+                <label for="expMember">記錄成員／付款人</label>
+                <input type="text" id="expMember" class="expense-input" placeholder="例如：公費、阿母（留空預設為公費）" />
+                <div class="member-quick-row" id="memberQuickRow"></div>
+              </div>
+              <div class="expense-field">
+                <label for="expNote">天數／備註（選填）</label>
+                <input type="text" id="expNote" class="expense-input" placeholder="例如：Day 4 滑雪現場現金" />
+              </div>
+            </div>
+            <div class="btn-row" style="margin-top:12px;">
+              <button type="submit" class="btn btn-primary" id="btnSubmitExpense" style="min-width:136px;">＋ 新增花費</button>
+            </div>
+          </form>
+
+          <div id="expenseMemberTotals" class="expense-member-totals"></div>
+
+          <div class="expense-filter-bar">
+            <div class="district-scroll" id="expenseCatFilterBar"></div>
+            <div class="district-scroll" id="expenseMemberFilterBar"></div>
+          </div>
+
+          <div class="expense-list" id="expenseList"></div>
         </div>
       </section>
 
@@ -5976,6 +6364,12 @@
     const STORAGE_BOOKING_KEY = 'seoul2027_place_booked_v1';
     const STORAGE_FAV_KEY = 'seoul2027_favorites_v1';
     const STORAGE_OVERVIEW_KEY = 'seoul2027_overview_open_v1';
+    const STORAGE_EXPENSES_KEY = 'seoul2027_expenses_v1';
+    const EXPENSE_CATEGORIES = ['體驗／租借', '餐飲美食', '交通', '購物採買', '住宿', '其他'];
+    const DEFAULT_EXPENSES = [
+      { id: 'exp_default_1', name: '護目鏡 + 安全帽租借', amount: 20000, currency: 'KRW', category: '體驗／租借', member: '公費', note: 'Day 4 滑雪裝備租借' },
+      { id: 'exp_default_2', name: '護膝與護臀租借', amount: 15000, currency: 'KRW', category: '體驗／租借', member: '公費', note: 'Day 4 滑雪裝備租借' }
+    ];
 
     const DEFAULT_RATE = 40.57;
     const QUICK_KRW_AMOUNTS = [1000, 3000, 5000, 10000, 30000, 50000, 100000, 200000];
@@ -6028,6 +6422,14 @@
     let reminderChecks = loadJsonStorage(STORAGE_CHECK_KEY, {});
     let placeBooked = loadJsonStorage(STORAGE_BOOKING_KEY, {});
     let favoritePlaces = loadJsonStorage(STORAGE_FAV_KEY, {});
+    let expensesList = loadJsonStorage(STORAGE_EXPENSES_KEY, null);
+    if (!Array.isArray(expensesList)) {
+      expensesList = DEFAULT_EXPENSES.map(item => ({ ...item }));
+    }
+    let expenseCatFilter = 'all';
+    let expenseMemberFilter = 'all';
+    let editingExpenseId = null;
+    let resetExpensesArmed = false;
 
     /* 6. 共用工具與距離計算函式 */
     let toastTimer = null;
@@ -6340,6 +6742,7 @@
         quick: document.getElementById('panel-quick'),
         directory: document.getElementById('panel-directory'),
         reminders: document.getElementById('panel-reminders'),
+        expenses: document.getElementById('panel-expenses'),
         exchange: document.getElementById('panel-exchange')
       };
 
@@ -6352,6 +6755,9 @@
         renderQuickGuide();
       } else if (mode === 'reminders') {
         panels.reminders.classList.add('active');
+      } else if (mode === 'expenses') {
+        panels.expenses.classList.add('active');
+        renderExpenses();
       } else if (mode === 'exchange') {
         panels.exchange.classList.add('active');
         setTimeout(() => {
@@ -7289,6 +7695,7 @@
       if (source !== 'main' && rateInput) rateInput.value = exchangeRate;
       if (source !== 'quick' && qRateInput) qRateInput.value = exchangeRate;
       renderQuickRates();
+      if (currentMode === 'expenses') renderExpenses();
       const krw = parseFloat(document.getElementById('inputKrw').value);
       if (!isNaN(krw) && krw >= 0) {
         const twdStr = String(Math.round(krw / exchangeRate));
@@ -7420,6 +7827,398 @@
       }
     }
 
+    /* 15.5 花費統整與成員自行新增 */
+    function saveExpenses() {
+      saveJsonStorage(STORAGE_EXPENSES_KEY, expensesList);
+    }
+
+    function expenseToKrw(item) {
+      const amt = Number(item.amount) || 0;
+      return item.currency === 'TWD' ? amt * exchangeRate : amt;
+    }
+
+    function expenseToTwd(item) {
+      const amt = Number(item.amount) || 0;
+      return item.currency === 'TWD' ? amt : amt / exchangeRate;
+    }
+
+    function getUniqueExpenseMembers() {
+      const set = new Set(['公費']);
+      expensesList.forEach(item => {
+        const m = (item.member || '').trim();
+        if (m) set.add(m);
+      });
+      return Array.from(set);
+    }
+
+    function renderExpenseQuickMembers() {
+      const wrap = document.getElementById('memberQuickRow');
+      if (!wrap) return;
+      const members = getUniqueExpenseMembers();
+      wrap.innerHTML = members.map(m =>
+        `<button type="button" class="member-quick-chip" data-pick-member="${escapeHtml(m)}">${escapeHtml(m)}</button>`
+      ).join('');
+      wrap.querySelectorAll('[data-pick-member]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const inp = document.getElementById('expMember');
+          if (inp) inp.value = btn.getAttribute('data-pick-member');
+        });
+      });
+    }
+
+    function resetExpenseForm() {
+      editingExpenseId = null;
+      const form = document.getElementById('expenseForm');
+      if (form) form.reset();
+      const cur = document.getElementById('expCurrency');
+      if (cur) cur.value = 'KRW';
+      const titleEl = document.getElementById('expenseFormTitle');
+      if (titleEl) titleEl.textContent = '新增花費項目';
+      const submitBtn = document.getElementById('btnSubmitExpense');
+      if (submitBtn) submitBtn.textContent = '＋ 新增花費';
+      const cancelBtn = document.getElementById('btnCancelExpenseEdit');
+      if (cancelBtn) cancelBtn.style.display = 'none';
+    }
+
+    function startEditExpense(id) {
+      const item = expensesList.find(x => x.id === id);
+      if (!item) return;
+      editingExpenseId = id;
+      document.getElementById('expName').value = item.name || '';
+      document.getElementById('expAmount').value = item.amount;
+      document.getElementById('expCurrency').value = item.currency || 'KRW';
+      document.getElementById('expCategory').value = EXPENSE_CATEGORIES.includes(item.category) ? item.category : '其他';
+      document.getElementById('expMember').value = item.member || '';
+      document.getElementById('expNote').value = item.note || '';
+      document.getElementById('expenseFormTitle').textContent = '編輯花費項目';
+      document.getElementById('btnSubmitExpense').textContent = '儲存變更';
+      document.getElementById('btnCancelExpenseEdit').style.display = '';
+      document.getElementById('expenseForm').scrollIntoView({ behavior: 'smooth', block: 'center' });
+      document.getElementById('expName').focus();
+    }
+
+    function deleteExpense(id) {
+      const idx = expensesList.findIndex(x => x.id === id);
+      if (idx === -1) return;
+      const removed = expensesList[idx];
+      expensesList.splice(idx, 1);
+      if (editingExpenseId === id) resetExpenseForm();
+      saveExpenses();
+      renderExpenses();
+      showToast(`已刪除「${removed.name}」`);
+    }
+
+    function renderExpenses() {
+      renderExpenseQuickMembers();
+
+      const filtered = expensesList.filter(item => {
+        if (expenseCatFilter !== 'all' && item.category !== expenseCatFilter) return false;
+        const memberName = (item.member || '公費').trim() || '公費';
+        if (expenseMemberFilter !== 'all' && memberName !== expenseMemberFilter) return false;
+        return true;
+      });
+
+      const totalKrw = filtered.reduce((sum, item) => sum + expenseToKrw(item), 0);
+      const totalTwd = filtered.reduce((sum, item) => sum + expenseToTwd(item), 0);
+      const isFiltered = expenseCatFilter !== 'all' || expenseMemberFilter !== 'all';
+      const scopeText = isFiltered ? '目前篩選小計' : '全部項目總計';
+
+      const summaryEl = document.getElementById('expenseSummaryGrid');
+      if (summaryEl) {
+        summaryEl.innerHTML = `
+          <div class="expense-stat-box is-primary">
+            <span class="expense-stat-label">${scopeText}（韓元）</span>
+            <span class="expense-stat-val">KRW ${formatNum(totalKrw)}</span>
+            <span class="expense-stat-sub">以匯率 1 TWD ＝ ${exchangeRate} KRW 換算</span>
+          </div>
+          <div class="expense-stat-box">
+            <span class="expense-stat-label">${scopeText}（折合台幣）</span>
+            <span class="expense-stat-val">約 TWD ${formatNum(totalTwd)}</span>
+            <span class="expense-stat-sub">韓元與台幣項目皆自動彙整</span>
+          </div>
+          <div class="expense-stat-box">
+            <span class="expense-stat-label">已登記項目</span>
+            <span class="expense-stat-val">${filtered.length} 筆</span>
+            <span class="expense-stat-sub">${isFiltered ? `全部共 ${expensesList.length} 筆` : '成員皆可隨時新增或編輯'}</span>
+          </div>
+        `;
+      }
+
+      // 各成員小計
+      const memberTotalsEl = document.getElementById('expenseMemberTotals');
+      if (memberTotalsEl) {
+        const byMember = new Map();
+        expensesList.forEach(item => {
+          const m = (item.member || '公費').trim() || '公費';
+          const prev = byMember.get(m) || { krw: 0, twd: 0, count: 0 };
+          prev.krw += expenseToKrw(item);
+          prev.twd += expenseToTwd(item);
+          prev.count += 1;
+          byMember.set(m, prev);
+        });
+        if (byMember.size > 0) {
+          memberTotalsEl.innerHTML = Array.from(byMember.entries()).map(([m, stat]) => `
+            <span class="member-total-pill">
+              <span>${escapeHtml(m)}（${stat.count}筆）</span>
+              <strong>KRW ${formatNum(stat.krw)}</strong>
+              <span style="color:var(--text-muted); font-size:12px;">≈ TWD ${formatNum(stat.twd)}</span>
+            </span>
+          `).join('');
+        } else {
+          memberTotalsEl.innerHTML = '';
+        }
+      }
+
+      // 分類篩選列
+      const catBarEl = document.getElementById('expenseCatFilterBar');
+      if (catBarEl) {
+        let catHtml = `<button type="button" class="district-pill ${expenseCatFilter === 'all' ? 'active' : ''}" data-exp-cat="all">全部分類 (${expensesList.length})</button>`;
+        EXPENSE_CATEGORIES.forEach(cat => {
+          const cnt = expensesList.filter(i => i.category === cat).length;
+          if (cnt > 0) {
+            catHtml += `<button type="button" class="district-pill ${expenseCatFilter === cat ? 'active' : ''}" data-exp-cat="${escapeHtml(cat)}">${escapeHtml(cat)} (${cnt})</button>`;
+          }
+        });
+        catBarEl.innerHTML = catHtml;
+        catBarEl.querySelectorAll('[data-exp-cat]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            expenseCatFilter = btn.getAttribute('data-exp-cat');
+            renderExpenses();
+          });
+        });
+      }
+
+      // 成員篩選列
+      const memBarEl = document.getElementById('expenseMemberFilterBar');
+      if (memBarEl) {
+        const usedMembers = Array.from(new Set(expensesList.map(i => (i.member || '公費').trim() || '公費')));
+        if (usedMembers.length > 1) {
+          let memHtml = `<button type="button" class="district-pill ${expenseMemberFilter === 'all' ? 'active' : ''}" data-exp-mem="all">全部成員</button>`;
+          usedMembers.forEach(m => {
+            const cnt = expensesList.filter(i => ((i.member || '公費').trim() || '公費') === m).length;
+            memHtml += `<button type="button" class="district-pill ${expenseMemberFilter === m ? 'active' : ''}" data-exp-mem="${escapeHtml(m)}">${escapeHtml(m)} (${cnt})</button>`;
+          });
+          memBarEl.innerHTML = memHtml;
+          memBarEl.style.display = '';
+          memBarEl.querySelectorAll('[data-exp-mem]').forEach(btn => {
+            btn.addEventListener('click', () => {
+              expenseMemberFilter = btn.getAttribute('data-exp-mem');
+              renderExpenses();
+            });
+          });
+        } else {
+          expenseMemberFilter = 'all';
+          memBarEl.innerHTML = '';
+          memBarEl.style.display = 'none';
+        }
+      }
+
+      // 花費列表
+      const listEl = document.getElementById('expenseList');
+      if (!listEl) return;
+      if (filtered.length === 0) {
+        listEl.innerHTML = `<div class="empty-state">${expensesList.length === 0 ? '目前尚無花費紀錄，請於上方表單新增第一筆花費。' : '目前篩選條件下沒有符合的花費項目。'}</div>`;
+        return;
+      }
+
+      listEl.innerHTML = filtered.map(item => {
+        const memberLabel = (item.member || '公費').trim() || '公費';
+        const isTwd = item.currency === 'TWD';
+        const primaryPrice = isTwd ? `TWD ${formatNum(item.amount)}` : `KRW ${formatNum(item.amount)}`;
+        const secondaryPrice = isTwd
+          ? `約 KRW ${formatNum(expenseToKrw(item))}`
+          : `約 TWD ${formatNum(expenseToTwd(item))}`;
+        return `
+          <article class="expense-item-card">
+            <div class="expense-item-main">
+              <div class="expense-item-title">${escapeHtml(item.name)}</div>
+              <div class="expense-item-meta">
+                <span class="badge badge-info">${escapeHtml(item.category || '其他')}</span>
+                <span class="badge badge-accent">${escapeHtml(memberLabel)}</span>
+                ${item.note ? `<span>${escapeHtml(item.note)}</span>` : ''}
+              </div>
+            </div>
+            <div class="expense-item-right">
+              <div class="expense-item-price">
+                <div class="expense-price-main">${primaryPrice}</div>
+                <div class="expense-price-sub">${secondaryPrice}</div>
+              </div>
+              <div class="expense-item-actions">
+                <button type="button" class="exp-mini-btn" data-edit-exp="${escapeHtml(item.id)}">編輯</button>
+                <button type="button" class="exp-mini-btn is-danger" data-del-exp="${escapeHtml(item.id)}">刪除</button>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+
+      listEl.querySelectorAll('[data-edit-exp]').forEach(btn => {
+        btn.addEventListener('click', () => startEditExpense(btn.getAttribute('data-edit-exp')));
+      });
+      listEl.querySelectorAll('[data-del-exp]').forEach(btn => {
+        btn.addEventListener('click', () => deleteExpense(btn.getAttribute('data-del-exp')));
+      });
+    }
+
+    function initExpensesTool() {
+      const form = document.getElementById('expenseForm');
+      if (form) {
+        form.addEventListener('submit', e => {
+          e.preventDefault();
+          const nameEl = document.getElementById('expName');
+          const amountEl = document.getElementById('expAmount');
+          const currencyEl = document.getElementById('expCurrency');
+          const categoryEl = document.getElementById('expCategory');
+          const memberEl = document.getElementById('expMember');
+          const noteEl = document.getElementById('expNote');
+
+          const name = (nameEl.value || '').trim();
+          const amount = parseFloat(amountEl.value);
+          if (!name) {
+            showToast('請輸入花費項目名稱');
+            nameEl.focus();
+            return;
+          }
+          if (isNaN(amount) || amount <= 0) {
+            showToast('請輸入大於 0 的金額');
+            amountEl.focus();
+            return;
+          }
+
+          const record = {
+            id: editingExpenseId || ('exp_' + Date.now() + '_' + Math.random().toString(36).slice(2, 6)),
+            name,
+            amount,
+            currency: currencyEl.value === 'TWD' ? 'TWD' : 'KRW',
+            category: categoryEl.value || '其他',
+            member: (memberEl.value || '').trim() || '公費',
+            note: (noteEl.value || '').trim()
+          };
+
+          if (editingExpenseId) {
+            const idx = expensesList.findIndex(x => x.id === editingExpenseId);
+            if (idx !== -1) expensesList[idx] = record;
+            else expensesList.unshift(record);
+            showToast(`已更新「${name}」`);
+          } else {
+            expensesList.push(record);
+            showToast(`已新增「${name}」`);
+          }
+
+          saveExpenses();
+          resetExpenseForm();
+          renderExpenses();
+        });
+      }
+
+      document.getElementById('btnCancelExpenseEdit')?.addEventListener('click', resetExpenseForm);
+
+      document.getElementById('btnCopyExpenses')?.addEventListener('click', () => {
+        if (expensesList.length === 0) {
+          showToast('目前沒有可複製的花費項目');
+          return;
+        }
+        const totalKrw = expensesList.reduce((s, i) => s + expenseToKrw(i), 0);
+        const totalTwd = expensesList.reduce((s, i) => s + expenseToTwd(i), 0);
+        const lines = [
+          '【首爾七天六夜賞雪行｜花費統整】',
+          ...expensesList.map((i, idx) => {
+            const m = (i.member || '公費').trim() || '公費';
+            const amtText = i.currency === 'TWD'
+              ? `TWD ${formatNum(i.amount)}`
+              : `KRW ${formatNum(i.amount)}（約 TWD ${formatNum(expenseToTwd(i))}）`;
+            return `${idx + 1}. ${i.name}：${amtText}［${i.category}／${m}${i.note ? '／' + i.note : ''}］`;
+          }),
+          `總計：KRW ${formatNum(totalKrw)}（約 TWD ${formatNum(totalTwd)}，匯率 ${exchangeRate}）`
+        ];
+        copyText(lines.join('\n'), '已複製花費明細，可直接貼到 LINE 群組');
+      });
+
+      document.getElementById('btnToggleExpenseSync')?.addEventListener('click', () => {
+        const box = document.getElementById('expenseSyncBox');
+        if (box) box.classList.toggle('open');
+      });
+
+      document.getElementById('btnExportExpenseCode')?.addEventListener('click', () => {
+        const payload = JSON.stringify(expensesList);
+        const ta = document.getElementById('expenseSyncInput');
+        if (ta) ta.value = payload;
+        copyText(payload, '已複製紀錄代碼，可傳給其他成員合併匯入');
+      });
+
+      document.getElementById('btnImportExpenseCode')?.addEventListener('click', () => {
+        const ta = document.getElementById('expenseSyncInput');
+        const raw = (ta ? ta.value : '').trim();
+        if (!raw) {
+          showToast('請先貼上花費紀錄代碼');
+          return;
+        }
+        try {
+          const parsed = JSON.parse(raw);
+          if (!Array.isArray(parsed)) throw new Error('not array');
+          const existingIds = new Set(expensesList.map(i => i.id));
+          let added = 0;
+          parsed.forEach(item => {
+            if (!item || typeof item.name !== 'string' || !item.name.trim()) return;
+            const amt = parseFloat(item.amount);
+            if (isNaN(amt) || amt <= 0) return;
+            const id = String(item.id || ('exp_imp_' + Date.now() + '_' + Math.random().toString(36).slice(2, 6)));
+            if (existingIds.has(id)) return;
+            existingIds.add(id);
+            expensesList.push({
+              id,
+              name: item.name.trim(),
+              amount: amt,
+              currency: item.currency === 'TWD' ? 'TWD' : 'KRW',
+              category: EXPENSE_CATEGORIES.includes(item.category) ? item.category : '其他',
+              member: String(item.member || '公費').trim() || '公費',
+              note: String(item.note || '').trim()
+            });
+            added += 1;
+          });
+          saveExpenses();
+          renderExpenses();
+          if (ta) ta.value = '';
+          showToast(added > 0 ? `已成功合併匯入 ${added} 筆新花費` : '沒有偵測到新的花費項目');
+        } catch (err) {
+          showToast('紀錄代碼格式不正確，請確認已完整複製');
+        }
+      });
+
+      const resetBtn = document.getElementById('btnResetExpenses');
+      if (resetBtn) {
+        resetBtn.addEventListener('click', () => {
+          if (!resetExpensesArmed) {
+            resetExpensesArmed = true;
+            resetBtn.textContent = '再點一次確認恢復';
+            setTimeout(() => {
+              resetExpensesArmed = false;
+              resetBtn.textContent = '恢復範例';
+            }, 3500);
+            return;
+          }
+          resetExpensesArmed = false;
+          resetBtn.textContent = '恢復範例';
+          expensesList = DEFAULT_EXPENSES.map(item => ({ ...item }));
+          expenseCatFilter = 'all';
+          expenseMemberFilter = 'all';
+          resetExpenseForm();
+          saveExpenses();
+          renderExpenses();
+          showToast('已恢復預設花費範例');
+        });
+      }
+
+      document.getElementById('btnSidebarExpenses')?.addEventListener('click', () => {
+        if (location.hash.startsWith('#/place/')) closePlaceDetail(false);
+        clearSearchSilently();
+        setMode('expenses');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+
+      renderExpenses();
+    }
+
     /* 16. 初始化 */
     function init() {
       initFontToggle();
@@ -7514,6 +8313,7 @@
       renderItinerary();
       renderReminders();
       initExchangeTool();
+      initExpensesTool();
       initSearchAndFilters();
 
       updateFavFilterButton();
