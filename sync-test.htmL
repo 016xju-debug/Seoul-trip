@@ -19,11 +19,11 @@
   <ul id="list"></ul>
 
   <script type="module">
-    import { initializeApp } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-app.js";
-    import {
-      initializeFirestore, persistentLocalCache, persistentMultipleTabManager,
-      collection, doc, addDoc, deleteDoc, onSnapshot, query, orderBy, serverTimestamp
-    } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-firestore.js";
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/11.0.1/firebase-app.js";
+  import {getFirestore, collection, doc, addDoc, deleteDoc,
+  onSnapshot, query, orderBy, serverTimestamp
+} from "https://www.gstatic.com/firebasejs/11.0.1/firebase-firestore.js";
+
 
     // 【替換 1】貼上你在階段二複製的設定
     const firebaseConfig = {
