@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>同步測試</title>
+  <style>
+    body { font-family: sans-serif; max-width: 480px; margin: 20px auto; padding: 0 16px; }
+    input, button { font-size: 16px; padding: 8px 12px; margin: 4px 0; }
+    li { display: flex; justify-content: space-between; padding: 8px 0; border-bottom: 1px solid #ddd; }
+  </style>
+</head>
+<body>
+  <h2>跨裝置即時同步測試</h2>
+  <p id="status">連線中...</p>
+  <input id="name" placeholder="品項（例：草莓）" />
+  <input id="amount" type="number" placeholder="韓元" />
+  <button id="btnAdd">新增</button>
+  <ul id="list"></ul>
+
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-app.js";
+    import {
+      initializeFirestore, persistentLocalCache, persistentMultipleTabManager,
+      collection, doc, addDoc, deleteDoc, onSnapshot, query, orderBy, serverTimestamp
+    } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-firestore.js";
+
+    // 【替換 1】貼上你在階段二複製的設定
+    const firebaseConfig = {
+      apiKey: "貼上你的_apiKey",
+      authDomain: "貼上你的_authDomain",
+      projectId: "貼上你的_projectId"
+    };
+
+    // 【替換 2】填入你在階段三設定的私密代碼
+    const ROOM_ID = "seoul2027-k9m4p8x2";
+
+    const app = initializeApp(firebaseConfig);
+    const db = initializeFirestore(app, {
+      localCache: persistentLocalCache({ tabManager: persistentMultipleTabManager() })
+    });
+
+    const expensesCol = collection(db, "trips", ROOM_ID, "expenses");
+
+    onSnapshot(query(expensesCol, orderBy("createdAt", "desc")), (snap) => {
+      document.getElementById("status").textContent =
+        snap.metadata.hasPendingWrites ? "離線暫存中" : "雲端即時同步中";
+      const list = document.getElementById("list");
+      list.innerHTML = "";
+      snap.forEach((d) => {
+        const item = d.data();
+        const li = document.createElement("li");
+        li.innerHTML = `<span>${item.name}：₩${item.amount}</span><button data-id="${d.id}">刪除</button>`;
+        list.appendChild(li);
+      });
+    });
+
+    document.getElementById("btnAdd").onclick = async () => {
+      const name = document.getElementById("name").value.trim();
+      const amount = Number(document.getElementById("amount").value);
+      if (!name || !amount) return;
+      await addDoc(expensesCol, { name, amount, createdAt: serverTimestamp() });
+      document.getElementById("name").value = "";
+      document.getElementById("amount").value = "";
+    };
+
+    document.getElementById("list").onclick = async (e) => {
+      if (e.target.dataset.id) {
+        await deleteDoc(doc(db, "trips", ROOM_ID, "expenses", e.target.dataset.id));
+      }
+    };
+  </script>
+</body>
+</html>
