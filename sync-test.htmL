@@ -7,66 +7,92 @@
   <style>
     body { font-family: sans-serif; max-width: 480px; margin: 20px auto; padding: 0 16px; }
     input, button { font-size: 16px; padding: 8px 12px; margin: 4px 0; }
-    li { display: flex; justify-content: space-between; padding: 8px 0; border-bottom: 1px solid #ddd; }
+    #errorBox { display: none; background: #fee2e2; color: #991b1b; padding: 10px 12px; border-radius: 8px; margin: 10px 0; white-space: pre-wrap; font-size: 14px; }
+    li { display: flex; justify-content: space-between; align-items: center; padding: 8px 0; border-bottom: 1px solid #ddd; }
   </style>
 </head>
 <body>
   <h2>跨裝置即時同步測試</h2>
   <p id="status">連線中...</p>
+  <div id="errorBox"></div>
   <input id="name" placeholder="品項（例：草莓）" />
   <input id="amount" type="number" placeholder="韓元" />
   <button id="btnAdd">新增</button>
   <ul id="list"></ul>
 
   <script type="module">
-  import { initializeApp } from "https://www.gstatic.com/firebasejs/11.0.1/firebase-app.js";
-  import {getFirestore, collection, doc, addDoc, deleteDoc,
-  onSnapshot, query, orderBy, serverTimestamp
-} from "https://www.gstatic.com/firebasejs/11.0.1/firebase-firestore.js";
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/11.0.1/firebase-app.js";
+    import {
+      getFirestore, collection, doc, addDoc, deleteDoc,
+      onSnapshot, query, orderBy, serverTimestamp
+    } from "https://www.gstatic.com/firebasejs/11.0.1/firebase-firestore.js";
 
+    const statusEl = document.getElementById("status");
+    const errorBox = document.getElementById("errorBox");
 
-    // 【替換 1】貼上你在階段二複製的設定
+    function showError(label, err) {
+      errorBox.style.display = "block";
+      errorBox.textContent = `${label}\n錯誤代碼：${err.code || "無"}\n詳細訊息：${err.message}`;
+      statusEl.textContent = "發生錯誤，請看上方紅框";
+    }
+
     const firebaseConfig = {
       apiKey: "AIzaSyBcj7dxtTy9RFmvPBJYFkNwYL-YcM40bfk",
       authDomain: "seoul-trip-2027-2c407.firebaseapp.com",
       projectId: "seoul-trip-2027-2c407"
     };
 
-    // 【替換 2】填入你在階段三設定的私密代碼
     const ROOM_ID = "seoul2027-k9m4p8x2";
 
     const app = initializeApp(firebaseConfig);
-    const db = initializeFirestore(app, {
-      localCache: persistentLocalCache({ tabManager: persistentMultipleTabManager() })
-    });
-
+    const db = getFirestore(app);
     const expensesCol = collection(db, "trips", ROOM_ID, "expenses");
 
-    onSnapshot(query(expensesCol, orderBy("createdAt", "desc")), (snap) => {
-      document.getElementById("status").textContent =
-        snap.metadata.hasPendingWrites ? "離線暫存中" : "雲端即時同步中";
-      const list = document.getElementById("list");
-      list.innerHTML = "";
-      snap.forEach((d) => {
-        const item = d.data();
-        const li = document.createElement("li");
-        li.innerHTML = `<span>${item.name}：₩${item.amount}</span><button data-id="${d.id}">刪除</button>`;
-        list.appendChild(li);
-      });
-    });
+    onSnapshot(
+      query(expensesCol, orderBy("createdAt", "desc")),
+      (snap) => {
+        errorBox.style.display = "none";
+        statusEl.textContent = snap.metadata.hasPendingWrites
+          ? "離線暫存中"
+          : `雲端即時同步中（目前共 ${snap.size} 筆）`;
+
+        const list = document.getElementById("list");
+        list.innerHTML = "";
+        snap.forEach((d) => {
+          const item = d.data();
+          const li = document.createElement("li");
+          const span = document.createElement("span");
+          span.textContent = `${item.name}：₩${item.amount}`;
+          const btn = document.createElement("button");
+          btn.textContent = "刪除";
+          btn.dataset.id = d.id;
+          li.append(span, btn);
+          list.appendChild(li);
+        });
+      },
+      (err) => showError("讀取失敗", err)
+    );
 
     document.getElementById("btnAdd").onclick = async () => {
       const name = document.getElementById("name").value.trim();
       const amount = Number(document.getElementById("amount").value);
       if (!name || !amount) return;
-      await addDoc(expensesCol, { name, amount, createdAt: serverTimestamp() });
-      document.getElementById("name").value = "";
-      document.getElementById("amount").value = "";
+      try {
+        await addDoc(expensesCol, { name, amount, createdAt: serverTimestamp() });
+        document.getElementById("name").value = "";
+        document.getElementById("amount").value = "";
+      } catch (err) {
+        showError("寫入失敗", err);
+      }
     };
 
     document.getElementById("list").onclick = async (e) => {
       if (e.target.dataset.id) {
-        await deleteDoc(doc(db, "trips", ROOM_ID, "expenses", e.target.dataset.id));
+        try {
+          await deleteDoc(doc(db, "trips", ROOM_ID, "expenses", e.target.dataset.id));
+        } catch (err) {
+          showError("刪除失敗", err);
+        }
       }
     };
   </script>
